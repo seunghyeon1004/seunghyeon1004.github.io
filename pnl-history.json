@@ -1400,6 +1400,12 @@
       "account_value": 0.0,
       "unrealized_pnl": 0,
       "open_positions": 0
+    },
+    {
+      "date": "2026-12-03",
+      "account_value": 0.0,
+      "unrealized_pnl": 0,
+      "open_positions": 0
     }
   ]
 }
