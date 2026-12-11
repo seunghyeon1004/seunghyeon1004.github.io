@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10 20:59 KST",
-  "btc_price": 48242.5,
-  "eth_price": 1472.55,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11 21:45 KST",
+  "btc_price": 46657.5,
+  "eth_price": 1447.45,
   "account_value": 0.0,
   "open_positions": 0,
   "unrealized_pnl": 0,
-  "report": "Minari Daily Report - 2026-12-10\nBTC: $48242.5 | ETH: $1472.55\nAccount: $0.00 | Positions: 0 | uPnL: +$0.00"
+  "report": "Minari Daily Report - 2026-12-11\nBTC: $46657.5 | ETH: $1447.45\nAccount: $0.00 | Positions: 0 | uPnL: +$0.00"
 }
