@@ -45,6 +45,7 @@ ${image ? `<meta property="og:image" content="${SITE}${image}">\n` : ''}<link re
     <nav class="nav__links" aria-label="주요 메뉴">
       <a href="/#work">작업 ${projects.length}</a>
       <a href="/#try">해보기</a>
+      <a href="/open-source/">Open Source</a>
       <a href="/#contact">연락</a>
     </nav>
   </div>
