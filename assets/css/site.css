@@ -210,7 +210,7 @@ h1, h2, h3 { word-break: keep-all; }
 }
 @media (max-width: 40rem) {
   .nav__links { gap: var(--space-md); }
-  .nav__links a:not(.btn):not([href="/open-source/"]) { display: none; }
+  .nav__links a:not(.btn):not([href="/open-source/"]):not([href="/studio/"]) { display: none; }
   .foot__in, .con__info { grid-template-columns: minmax(0, 1fr); }
   .bars li { grid-template-columns: 5.5rem minmax(0, 1fr) 4.5rem; gap: var(--space-sm); }
   .pager { grid-template-columns: minmax(0, 1fr); }
