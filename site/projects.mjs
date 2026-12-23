@@ -151,7 +151,7 @@ export const projects = [
       '빨리 만드는 것보다, 어느 맥도 과부하 없이 30초 영상을 만들어 내는 게 목표였어요. 실측값과 빠지기 쉬운 함정은 스크립트와 함께 공개했어요.',
     ],
     facts: [['장비', '맥 미니 M4 Pro 24GB 4대'], ['3초 영상, 1대', '338.2초'], ['3초 영상, 2대', '209.0초'], ['3초 영상, 3대', '164.8초']],
-    links: [['비교 영상 보기', 'https://youtube.com/shorts/9YtuoVPRdM0'], ['만든 영상', 'https://youtu.be/UWLWwA30DeU'], ['저장소', 'https://github.com/seunghyeon1004/mac-mini-mesh-ai-video']],
+    links: [['비교 영상 보기', 'https://youtube.com/shorts/9YtuoVPRdM0'], ['만든 영상', 'https://youtu.be/UWLWwA30DeU'], ['저장소', 'https://github.com/seunghyeon1004/mac-mini-mesh-ai-video'], ['영어 연재', 'https://seunghyeonlab.blogspot.com/2026/11/four-mac-minis-for-ai-video-from-499.html']],
   },
   {
     slug: 'f301', name: 'F301', year: 2026, kind: 'research', status: '공개', state: 'out', img: true,
@@ -166,13 +166,13 @@ export const projects = [
   },
   {
     slug: 'blog-auto', name: '블로그 자동 발행', year: 2026, kind: 'auto', status: '운영 중', state: 'in',
-    line: '주제 고르기부터 근거 찾기, 쓰기, 검수, 발행까지 사람 손 없이 하루 다섯 편씩 올라가요.',
+    line: '글마다 공식 자료를 먼저 모으고, 검수를 통과한 글만 올려요.',
     body: [
-      '네이버 블로그와 구글 블로거에 정해진 시각마다 글을 올려요. 글마다 근거 자료를 먼저 모으고, 따로 둔 검수 단계를 통과해야 발행돼요.',
+      '네이버 블로그에는 한국어로, 구글 블로거에는 영어로 올려요. 주제 고르기, 근거 찾기, 쓰기, 검수를 따로 나눠서 자동으로 돌려요.',
       '발행에 실패하면 원인을 기록하고 같은 입력으로 다시 확인해요. 코드는 비공개이고, 결과물은 블로그에서 볼 수 있어요.',
     ],
-    facts: [['발행처', '네이버 블로그, 구글 블로거'], ['주기', '하루 5편'], ['코드', '비공개']],
-    links: [['블로그 보기', 'https://blog.naver.com/seunghyeonlab']],
+    facts: [['발행처', '네이버 블로그, 구글 블로거'], ['코드', '비공개']],
+    links: [['네이버 블로그', 'https://blog.naver.com/seunghyeonlab'], ['영어 블로그', 'https://seunghyeonlab.blogspot.com/']],
   },
   {
     slug: 'video-pipeline', name: '영상 제작 파이프라인', year: 2026, kind: 'auto', status: '운영 중', state: 'in',
