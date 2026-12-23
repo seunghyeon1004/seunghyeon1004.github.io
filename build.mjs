@@ -19,6 +19,16 @@ const size = (file) => {
   return `width="${w}" height="${h}"`;
 };
 
+// 검색엔진에 알려 주는 작성자 정보. 첫 화면에만 넣는다.
+const PERSON = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', '@id': `${SITE}/#website`, url: `${SITE}/`, name: 'Seunghyeon', inLanguage: 'ko', publisher: { '@id': `${SITE}/#person` } },
+    { '@type': 'Person', '@id': `${SITE}/#person`, name: 'Seunghyeon', url: `${SITE}/`,
+      sameAs: ['https://seunghyeonlab.blogspot.com/', 'https://www.youtube.com/@seunghyeonlab', GH, X] },
+  ],
+});
+
 const head = ({ title, desc, path, image }) => `<!doctype html>
 <html lang="ko">
 <head>
@@ -36,7 +46,7 @@ ${image ? `<meta property="og:image" content="${SITE}${image}">\n` : ''}<link re
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css">
-</head>
+${path === '/' ? `<script type="application/ld+json">${PERSON}</script>\n` : ''}</head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="nav">
