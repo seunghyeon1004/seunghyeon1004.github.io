@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>오늘의 공부</title>
+<style>
+:root{--bg:#F7F5FB;--card:#FFFFFF;--fg:#1A1F2C;--muted:#5A6272;--line:#E4DFEE;--pri:#5B3CC4;--pri-soft:#EEE9FB;--ok:#0F7A4F;--ok-soft:#E3F4EC;--no:#B42318;--no-soft:#FCE9E7;--code:#F3F1F7}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:640px;margin:0 auto;padding:12px 14px 80px}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 2px 10px}
+header h1{font-size:17px;margin:0}
+header .sub{font-size:13px;color:var(--muted)}
+select{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);max-width:46vw}
+.tabs{display:flex;gap:6px;position:sticky;top:0;background:var(--bg);padding:6px 0;z-index:5}
+.tabs button{flex:1;min-height:46px;font:inherit;font-weight:600;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--muted);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--pri);border-color:var(--pri);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:10px 0}
+iframe{width:100%;border:0;display:block;min-height:400px;background:#fff;border-radius:12px}
+.meta{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:6px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--pri);background:var(--pri-soft);border-radius:999px;padding:2px 10px}
+.bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin:4px 0 12px}
+.bar i{display:block;height:100%;background:var(--pri);transition:width .25s ease-out}
+.stem{font-size:17px;font-weight:600;margin:8px 0 10px;word-break:keep-all}
+pre{background:var(--code);border-radius:10px;padding:10px 12px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-all;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:6px 4px;text-align:center;word-break:break-all}
+th{background:var(--pri-soft)}
+.choices{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.btn{min-height:48px;font:inherit;text-align:left;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--fg);cursor:pointer;transition:background-color .15s,border-color .15s}
+.btn:active{background:var(--pri-soft)}
+.btn:focus-visible,.tabs button:focus-visible,.main:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.btn.ok{border-color:var(--ok);background:var(--ok-soft)}
+.btn.no{border-color:var(--no);background:var(--no-soft)}
+.btn[disabled]{cursor:default}
+.ghost{background:transparent;border-style:dashed;color:var(--muted);text-align:center}
+.main{display:block;width:100%;min-height:50px;font:inherit;font-weight:700;border:0;border-radius:12px;background:var(--pri);color:#fff;cursor:pointer;margin-top:12px}
+.main.sec{background:var(--pri-soft);color:var(--pri)}
+.fb{margin-top:12px;padding:12px 14px;border-radius:12px;font-size:15px}
+.fb.ok{background:var(--ok-soft);color:#0B5137}
+.fb.no{background:var(--no-soft);color:#7A1810}
+.fb b{display:block;margin-bottom:4px}
+.model{margin-top:10px;padding:12px 14px;border-left:4px solid var(--pri);background:var(--pri-soft);border-radius:8px;font-size:15px}
+.model small{display:block;color:var(--pri);font-weight:700;margin-bottom:2px}
+.line{min-height:56px;border:1.5px dashed var(--line);border-radius:12px;padding:10px;margin:8px 0;font-size:15px}
+.line:empty::before{content:"아래 조각을 순서대로 누르세요";color:var(--muted)}
+.pieces{display:flex;flex-wrap:wrap;gap:8px}
+.pieces .btn{text-align:center;padding:8px 12px;min-height:44px}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.center{text-align:center;color:var(--muted)}
+.big{font-size:28px;font-weight:800;color:var(--fg)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1 id="title">오늘의 공부</h1><div class="sub" id="subtitle"></div></div>
+    <select id="daySel" aria-label="다른 날 보기" hidden></select>
+  </header>
+  <div class="tabs" role="tablist" id="tabs" hidden>
+    <button role="tab" id="tRead" aria-selected="true">읽기</button>
+    <button role="tab" id="tQuiz" aria-selected="false">퀴즈</button>
+  </div>
+  <main id="view"><div class="card center">불러오는 중…</div></main>
+</div>
+<script>
+(function(){
+'use strict';
+var OWNER='seunghyeon1004', REPO='imyong-study';
+var qs=new URLSearchParams(location.search), MOCK=qs.get('mock')==='1';
+var token=localStorage.getItem('gh_token');
+var $=function(id){return document.getElementById(id)};
+var view=$('view');
+function el(tag,attrs,kids){var e=document.createElement(tag);if(attrs)for(var k in attrs){if(k==='text')e.textContent=attrs[k];else if(k==='cls')e.className=attrs[k];else if(k.slice(0,2)==='on')e.addEventListener(k.slice(2),attrs[k]);else e.setAttribute(k,attrs[k]);}(kids||[]).forEach(function(c){if(c)e.appendChild(typeof c==='string'?document.createTextNode(c):c)});return e}
+function show(){view.textContent='';for(var i=0;i<arguments.length;i++)view.appendChild(arguments[i]);window.scrollTo(0,0)}
+function pad(n){return String(n).padStart(3,'0')}
+function todayKST(){return new Date(Date.now()+9*3600e3).toISOString().slice(0,10)}
+
+function api(path,opt){
+  opt=opt||{};
+  if(MOCK){ if(opt.method==='PUT'){console.log('[mock PUT]',path);return Promise.resolve({})} if(opt.meta)return Promise.resolve(null); return fetch('_mock/'+path).then(function(r){if(!r.ok)throw new Error(r.status);return opt.raw?r.text():r.json()}) }
+  var h={'Authorization':'Bearer '+token,'X-GitHub-Api-Version':'2022-11-28'};
+  if(opt.raw)h.Accept='application/vnd.github.raw+json'; else h.Accept='application/vnd.github+json';
+  var init={method:opt.method||'GET',headers:h};
+  if(opt.body){init.body=JSON.stringify(opt.body);h['Content-Type']='application/json'}
+  return fetch('https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/'+path,init).then(function(r){
+    if(opt.meta&&r.status===404)return null;
+    if(r.status===401){localStorage.removeItem('gh_token');throw new Error('auth')}
+    if(!r.ok)throw new Error(r.status);
+    return opt.raw?r.text():r.json();
+  });
+}
+function loginScreen(msg){
+  $('tabs').hidden=true;$('daySel').hidden=true;
+  show(el('div',{cls:'card'},[
+    el('p',{cls:'stem',text:'GitHub으로 로그인해 주세요'}),
+    el('p',{text:msg||'본인 계정만 들어올 수 있어요. 한 번 로그인하면 이 기기에서는 계속 유지돼요.'}),
+    el('button',{cls:'main',text:'GitHub으로 로그인',onclick:function(){
+      localStorage.setItem('gh_return_to',location.href);
+      location.href='https://github.com/login/oauth/authorize?client_id=Ov23liPTjQi5F2bNMeiC&redirect_uri='+encodeURIComponent('https://seunghyeon1004.github.io/subscribers.html')+'&scope=repo';
+    }})
+  ]));
+}
+function checkUser(){
+  if(MOCK)return Promise.resolve(true);
+  if(!token)return Promise.resolve(false);
+  return fetch('https://api.github.com/user',{headers:{'Authorization':'Bearer '+token}}).then(function(r){
+    if(!r.ok)return false; return r.json().then(function(u){return u.login===OWNER});
+  }).catch(function(){return false});
+}
+
+var idx=[], day=null, quiz=null, html=null, state=null;
+function pickDay(){
+  var avail=idx.filter(function(d){return d.html});
+  var want=parseInt(qs.get('d'),10);
+  if(want){var f=avail.filter(function(d){return d.n===want})[0];if(f)return f}
+  var t=todayKST(), past=avail.filter(function(d){return d.date<=t});
+  return past.length?past[past.length-1]:avail[0];
+}
+function boot(){
+  checkUser().then(function(ok){
+    if(!ok){loginScreen(token?'이 계정으로는 들어올 수 없어요. 본인 GitHub 계정으로 다시 로그인해 주세요.':null);return}
+    api('index.json').then(function(j){
+      idx=j; day=pickDay();
+      if(!day){show(el('div',{cls:'card center',text:'아직 올라온 학습 내용이 없어요.'}));return}
+      var sel=$('daySel');sel.textContent='';
+      idx.filter(function(d){return d.html}).forEach(function(d){var o=el('option',{value:d.n,text:d.n+'일차 '+d.date.slice(5)});if(d.n===day.n)o.selected=true;sel.appendChild(o)});
+      sel.hidden=false;sel.onchange=function(){location.search='?d='+sel.value+(MOCK?'&mock=1':'')};
+      $('title').textContent=day.n+'일차 / 224';
+      $('subtitle').textContent=day.date+' · '+day.topic;
+      $('tabs').hidden=false;
+      $('tRead').onclick=function(){tab('read')};$('tQuiz').onclick=function(){tab('quiz')};
+      tab(qs.get('tab')==='quiz'?'quiz':'read');
+    }).catch(fail);
+  });
+}
+function fail(e){if(e&&e.message==='auth'){token=null;loginScreen();return}show(el('div',{cls:'card center',text:'불러오지 못했어요. 잠시 뒤 새로고침해 주세요. ('+(e&&e.message)+')'}))}
+function tab(which){
+  $('tRead').setAttribute('aria-selected',which==='read');$('tQuiz').setAttribute('aria-selected',which==='quiz');
+  if(which==='read')renderRead();else renderQuizStart();
+}
+function renderRead(){
+  var go=function(){
+    var f=el('iframe',{sandbox:'allow-same-origin',title:'오늘의 학습 메일'});
+    f.srcdoc=html;
+    f.onload=function(){try{var d=f.contentDocument;var fit=function(){f.style.height=(d.documentElement.scrollHeight+8)+'px'};fit();setTimeout(fit,300);
+      d.querySelectorAll('a').forEach(function(a){a.target='_blank';a.rel='noopener'})}catch(e){}};
+    show(el('div',{cls:'card',style:'padding:6px'},[f]),
+      el('button',{cls:'main',text:day.quiz?'다 읽었어요, 퀴즈 풀기':'퀴즈는 아직 준비 중이에요',onclick:function(){if(day.quiz)tab('quiz')}}));
+  };
+  if(html)return go();
+  api('days/day'+pad(day.n)+'.html',{raw:true}).then(function(t){html=t;go()}).catch(fail);
+}
+
+/* ---------- quiz ---------- */
+var KEY='imyong_res_'+pad(0);
+function loadState(){KEY='imyong_res_'+pad(day.n);try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}}
+function saveState(){localStorage.setItem(KEY,JSON.stringify(state))}
+function renderQuizStart(){
+  if(!day.quiz){show(el('div',{cls:'card center',text:'이 날의 퀴즈는 아직 준비 중이에요.'}));return}
+  var go=function(){
+    state=loadState();
+    if(state&&state.done){return renderSummary()}
+    if(!state)state={n:day.n,date:day.date,started:new Date().toISOString(),answers:[],done:false};
+    renderQ(state.answers.length);
+  };
+  if(quiz)return go();
+  api('days/day'+pad(day.n)+'.quiz.json').then(function(j){quiz=j;go()}).catch(fail);
+}
+function header(i){
+  var q=quiz.questions[i], N=quiz.questions.length;
+  var bar=el('div',{cls:'bar'},[el('i',{style:'width:'+Math.round(i/N*100)+'%'})]);
+  return [el('div',{cls:'meta'},[el('span',{cls:'tag',text:q.tag||'오늘'}),el('span',{text:(i+1)+' / '+N})]),bar];
+}
+function body(q){
+  var parts=[el('p',{cls:'stem',text:q.stem})];
+  if(q.code)parts.push(el('pre',{text:q.code}));
+  if(q.table){var t=el('table');var tr=el('tr');q.table.head.forEach(function(h){tr.appendChild(el('th',{text:h}))});t.appendChild(tr);
+    q.table.rows.forEach(function(r){var tr2=el('tr');r.forEach(function(c){tr2.appendChild(el('td',{text:c}))});t.appendChild(tr2)});parts.push(t)}
+  return parts;
+}
+function record(q,res){state.answers.push(Object.assign({id:q.id,concept:q.concept,type:q.type,at:new Date().toISOString()},res));saveState()}
+function nextBtn(i){
+  var last=i+1>=quiz.questions.length;
+  return el('div',{},[
+    el('button',{cls:'main',text:last?'결과 보기':'다음 문제',onclick:function(){if(last)finish();else renderQ(i+1)}}),
+    last?null:el('button',{cls:'main sec',text:'오늘은 여기까지',onclick:finish})
+  ]);
+}
+function modelBox(q){return el('div',{cls:'model'},[el('small',{text:'답안에 쓸 문장'}),q.model])}
+function renderQ(i){
+  if(i>=quiz.questions.length)return finish();
+  var q=quiz.questions[i];
+  var card=el('div',{cls:'card'},header(i).concat(body(q)));
+  if(q.type==='order')return renderOrder(i,q,card);
+  var area=el('div');
+  var reveal=el('button',{cls:'main sec',text:'머릿속으로 답을 떠올린 뒤 보기 열기',onclick:function(){reveal.remove();openChoices()}});
+  card.appendChild(reveal);card.appendChild(area);show(card);
+  function openChoices(){
+    var box=el('div',{cls:'choices'}), btns=[];
+    q.choices.forEach(function(c,k){var b=el('button',{cls:'btn',text:(k+1)+'. '+c,onclick:function(){pick(k)}});btns.push(b);box.appendChild(b)});
+    var idk=el('button',{cls:'btn ghost',text:'모르겠어요',onclick:function(){pick(-1)}});box.appendChild(idk);
+    area.appendChild(box);
+    function pick(k){
+      btns.concat([idk]).forEach(function(b){b.disabled=true});
+      var ok=k===q.answer;
+      btns[q.answer].classList.add('ok');
+      if(k>=0&&!ok)btns[k].classList.add('no');
+      record(q,{choice:k,correct:ok});
+      var fb=el('div',{cls:'fb '+(ok?'ok':'no')},[el('b',{text:ok?'정답이에요':(k<0?'괜찮아요, 정답은 '+(q.answer+1)+'번이에요':'오답이에요. 정답은 '+(q.answer+1)+'번')})]);
+      if(k>=0&&!ok&&q.why&&q.why[k])fb.appendChild(el('div',{text:'고른 답: '+q.why[k]}));
+      if(q.why&&q.why[q.answer])fb.appendChild(el('div',{text:(ok?'':'정답: ')+q.why[q.answer]}));
+      area.appendChild(fb);area.appendChild(modelBox(q));area.appendChild(nextBtn(i));
+      fb.scrollIntoView({behavior:'smooth',block:'nearest'});
+    }
+  }
+}
+function renderOrder(i,q,card){
+  var chosen=[], line=el('div',{cls:'line'}), pbox=el('div',{cls:'pieces'}), btns=[];
+  var order=q.pieces.map(function(_,k){return k}).sort(function(a,b){return ((a*7919+q.id.length*31)%13)-((b*7919+q.id.length*31)%13)});
+  order.forEach(function(k){var b=el('button',{cls:'btn',text:q.pieces[k],onclick:function(){chosen.push(k);b.disabled=true;b.style.opacity=.35;draw()}});btns[k]=b;pbox.appendChild(b)});
+  var undo=el('button',{cls:'btn ghost',text:'하나 되돌리기',onclick:function(){var k=chosen.pop();if(k!==undefined){btns[k].disabled=false;btns[k].style.opacity=1}draw()}});
+  var check=el('button',{cls:'main',text:'확인',onclick:function(){grade(false)}});
+  var idk=el('button',{cls:'main sec',text:'모르겠어요, 답 보기',onclick:function(){grade(true)}});
+  function draw(){line.textContent=chosen.map(function(k){return q.pieces[k]}).join(' ');check.disabled=chosen.length===0}
+  card.appendChild(line);card.appendChild(pbox);card.appendChild(el('div',{cls:'row',style:'margin-top:8px'},[undo]));card.appendChild(check);card.appendChild(idk);show(card);draw();
+  function grade(gaveUp){
+    var ok=!gaveUp&&chosen.join(',')===q.answer_order.join(',');
+    [check,idk,undo].concat(btns).forEach(function(b){b.disabled=true});
+    record(q,{choice:gaveUp?-1:chosen,correct:ok});
+    var fb=el('div',{cls:'fb '+(ok?'ok':'no')},[el('b',{text:ok?'정답이에요':'이 순서가 맞아요'})]);
+    if(!ok){var wrong=chosen.filter(function(k){return q.answer_order.indexOf(k)<0});if(wrong.length)fb.appendChild(el('div',{text:'들어가면 안 되는 조각: '+wrong.map(function(k){return q.pieces[k]}).join(', ')}))}
+    card.appendChild(fb);card.appendChild(modelBox(q));card.appendChild(nextBtn(i));
+    fb.scrollIntoView({behavior:'smooth',block:'nearest'});
+  }
+}
+function finish(){
+  state.done=true;state.finished=new Date().toISOString();saveState();
+  renderSummary();
+  var path='results/day'+pad(day.n)+'.json';
+  api(path,{meta:true}).then(function(m){
+    var body={message:day.n+'일차 퀴즈 결과',content:btoa(unescape(encodeURIComponent(JSON.stringify(state,null,1))))};
+    if(m&&m.sha)body.sha=m.sha;
+    return api(path,{method:'PUT',body:body});
+  }).then(function(){state.synced=true;saveState();var s=$('sync');if(s)s.textContent='기록 저장됨. 틀린 문제는 다음 복습에 다시 나와요.'})
+   .catch(function(){var s=$('sync');if(s)s.textContent='기록을 서버에 못 올렸어요. 이 기기에는 남아 있고 다음에 열면 다시 올려요.'});
+}
+function renderSummary(){
+  var a=state.answers, ok=a.filter(function(x){return x.correct}).length;
+  var wrong=a.filter(function(x){return !x.correct}).map(function(x){var q=quiz.questions.filter(function(qq){return qq.id===x.id})[0];return q});
+  var kids=[el('p',{cls:'center',text:day.n+'일차 퀴즈'}),el('p',{cls:'center big',text:ok+' / '+a.length}),
+    el('p',{cls:'center',text:a.length<quiz.questions.length?'오늘은 여기까지도 충분해요.':'끝까지 풀었어요. 수고했어요.'})];
+  if(wrong.length){kids.push(el('p',{cls:'stem',text:'다시 볼 문장'}));wrong.forEach(function(q){if(q)kids.push(modelBox(q))})}
+  kids.push(el('p',{cls:'center',id:'sync',text:state.synced?'기록 저장됨.':'기록 저장 중…'}));
+  kids.push(el('button',{cls:'main sec',text:'처음부터 다시 풀기',onclick:function(){localStorage.removeItem(KEY);state=null;renderQuizStart()}}));
+  show(el('div',{cls:'card'},kids));
+  if(state.done&&!state.synced&&!finish._retry){finish._retry=1;finish()}
+}
+boot();
+})();
+</script>
+</body>
+</html>
