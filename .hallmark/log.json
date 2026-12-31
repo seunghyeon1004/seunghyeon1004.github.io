@@ -2,6 +2,33 @@
  {
   "mode": "redesign",
   "depth": "full",
+  "scope": "site",
+  "shape": "Narrative Workflow",
+  "theme": "Darkroom, harbour palette",
+  "axes": "dark/grotesk-sans/chromatic-orange",
+  "hero": "Full-screen depth scan",
+  "nav": "Masthead",
+  "footer": "Three columns",
+  "imagery": "Original portfolio film and screenshots, fictional festival artwork",
+  "signature": "Scan the harbour into particles, then try the effect on a photo that stays on the device",
+  "sections": [
+   "harbour film",
+   "Nunchi handoff",
+   "Jeju calculation",
+   "25 projects",
+   "photo lab",
+   "render timings",
+   "screenings",
+   "contact"
+  ],
+  "entry": "index.html",
+  "prompt": "Interactive portfolio and film programme in Korean and English",
+  "date": "2026-12-31",
+  "fingerprint": "A colour harbour dissolves into amber points. A folded print changes with each decision. Six stills select exact cuts."
+ },
+ {
+  "mode": "redesign",
+  "depth": "full",
   "scope": "page",
   "shape": "screening programme",
   "theme": "site Ink dark (shared)",

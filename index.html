@@ -1,308 +1,391 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" id="top">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Seunghyeon | AI로 영상, 앱, 자동화를 만들어요</title>
-<meta name="description" content="해커톤에 낸 것부터 출시한 앱까지, 혼자 만든 것 24개를 모아 뒀어요.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seunghyeon | AI 제품과 자동화, 인터랙티브 영상</title>
+<meta name="description" content="Seunghyeon이 만든 25개 작업을 모았어요. 입체 영상과 눈치의 인계 예시를 체험하고 제주 공공데이터를 검산해 보세요.">
 <link rel="canonical" href="https://seunghyeon1004.github.io/">
+<link rel="alternate" hreflang="ko" href="https://seunghyeon1004.github.io/">
+<link rel="alternate" hreflang="en" href="https://seunghyeon1004.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://seunghyeon1004.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Seunghyeon | AI로 영상, 앱, 자동화를 만들어요">
-<meta property="og:description" content="해커톤에 낸 것부터 출시한 앱까지, 혼자 만든 것 24개를 모아 뒀어요.">
+<meta property="og:title" content="Seunghyeon | AI 제품과 자동화, 인터랙티브 영상">
+<meta property="og:description" content="Seunghyeon이 만든 25개 작업을 모았어요. 입체 영상과 눈치의 인계 예시를 체험하고 제주 공공데이터를 검산해 보세요.">
 <meta property="og:url" content="https://seunghyeon1004.github.io/">
-<meta property="og:image" content="https://seunghyeon1004.github.io/assets/hero/poster.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/site.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://seunghyeon1004.github.io/#website","url":"https://seunghyeon1004.github.io/","name":"Seunghyeon","inLanguage":"ko","publisher":{"@id":"https://seunghyeon1004.github.io/#person"}},{"@type":"Person","@id":"https://seunghyeon1004.github.io/#person","name":"Seunghyeon","url":"https://seunghyeon1004.github.io/","sameAs":["https://seunghyeonlab.blogspot.com/","https://www.youtube.com/@seunghyeonlab","https://github.com/seunghyeon1004","https://x.com/baegseungh7061"]}]}</script>
+<meta property="og:image" content="https://seunghyeon1004.github.io/assets/hero/harbor-share.jpg">
+<meta property="og:image:alt" content="새벽 항구와 붉은 배가 입자로 바뀌는 장면">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/familjen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/harbour.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/harbor.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://seunghyeon1004.github.io/#website","url":"https://seunghyeon1004.github.io/","name":"Seunghyeon","inLanguage":["ko","en"],"publisher":{"@id":"https://seunghyeon1004.github.io/#person"}},{"@type":"Person","@id":"https://seunghyeon1004.github.io/#person","name":"Seunghyeon","url":"https://seunghyeon1004.github.io/","sameAs":["https://seunghyeonlab.blogspot.com/","https://www.youtube.com/@seunghyeonlab","https://github.com/seunghyeon1004","https://x.com/baegseungh7061"]}]}</script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
-<header class="nav">
-  <div class="container nav__in">
-    <a class="nav__mark" href="/">Seunghyeon</a>
-    <nav class="nav__links" aria-label="주요 메뉴">
-      <a href="/#work">작업 24</a>
-      <a href="/#try">해보기</a>
-      <a href="/studio/">Studio</a>
-      <a href="/open-source/">Open Source</a>
-      <a href="/#contact">연락</a>
-    </nav>
-  </div>
+<header class="mast">
+  <nav class="mast__bar surround" aria-label="주요 메뉴">
+    <a class="wordmark" href="/" rel="home"><svg class="mark" width="44" height="36" viewBox="0 0 44 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65">
+  <ellipse cx="12" cy="18" rx="7.1" ry="17" transform="rotate(23 12 18)"/><ellipse cx="16" cy="18" rx="7.1" ry="17" transform="rotate(23 16 18)"/><ellipse cx="20" cy="18" rx="7.1" ry="17" transform="rotate(23 20 18)"/><ellipse cx="24" cy="18" rx="7.1" ry="17" transform="rotate(23 24 18)"/><ellipse cx="28" cy="18" rx="7.1" ry="17" transform="rotate(23 28 18)"/><ellipse cx="32" cy="18" rx="7.1" ry="17" transform="rotate(23 32 18)"/>
+</svg>Seunghyeon</a>
+    <div class="mast__links">
+      <a href="/#work">작업 <sup>25</sup></a>
+      <a href="/#try">사진 실험실</a>
+      <a href="/film/ko/">단편영화</a>
+    </div>
+    <a class="language" data-alt href="/en/" lang="en" hreflang="en" aria-label="English">EN</a>
+    <details class="menu">
+      <summary aria-label="전체 메뉴"><svg class="icon icon--menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg><svg class="icon icon--close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></summary>
+      <div class="menu__items">
+        <a href="/#nunchi">눈치</a>
+        <a href="/#work">전체 작업 <sup>25</sup></a>
+        <a href="/#try">사진 실험실</a>
+        <a href="/#mesh">맥 미니 실험</a>
+        <a href="/film/ko/">단편영화</a>
+        <a href="/studio/">Studio</a><a href="/open-source/">Open Source</a>
+        <a href="/#contact">연락</a>
+      </div>
+    </details>
+  </nav>
 </header>
 <main id="main">
-<section class="hero">
-  <div class="hero__stage">
-    <img src="/assets/hero/poster.webp" alt="새벽 안개가 깔린 돌 항구에 붉은 고깃배가 매여 있는 장면. AI로 만든 영상의 한 장면입니다." width="1280" height="720" fetchpriority="high">
-    <canvas data-src="/assets/hero/harbor-depth.mp4" data-src-small="/assets/hero/harbor-depth-small.mp4" aria-hidden="true"></canvas>
-  </div>
-  <div class="container hero__in">
-    <div class="hero__main">
-      <h1 class="visually-hidden">Seunghyeon이 만든 것 24개</h1>
-      <div class="asks">
-        <button class="chip" type="button" data-q="지금 써볼 수 있는 거">지금 써볼 수 있는 거</button>
-        <button class="chip" type="button" data-q="해커톤 나간 거">해커톤 나간 거</button>
-        <button class="chip" type="button" data-q="자동화">자동화</button>
-        <button class="chip" type="button" data-q="영상 있는 거">영상 있는 거</button>
-      </div>
+<section class="hero" aria-labelledby="title">
+    <h1 class="visually-hidden" id="title">Seunghyeon이 만든 인터랙티브 영상과 AI 프로젝트</h1>
+    <div class="hero__stage">
+      <img src="/assets/hero/poster.webp" alt="새벽 항구의 붉은 고깃배와 불이 켜진 집들. AI로 만든 영상이에요." width="1280" height="720" fetchpriority="high">
+      <video loop muted playsinline poster="/assets/hero/poster.webp" preload="none" aria-hidden="true" tabindex="-1"></video>
+      <canvas data-src="/assets/hero/harbor-depth.mp4" data-src-small="/assets/hero/harbor-depth-small.mp4" aria-hidden="true"></canvas>
     </div>
-  </div>
-</section>
-
-<section class="con" id="work" aria-labelledby="work-title">
-  <div class="container">
-    <h2 id="work-title" class="visually-hidden">작업 24개</h2>
-    <p class="con__say" aria-hidden="true">지금까지 만든 24개예요.</p>
-    <p class="visually-hidden" role="status"></p>
-    <div class="con__in">
-      <div class="con__view">
-        <div class="shot con__media"><img src="/assets/work/mureobopseo.webp" alt="물어봅서 결과 화면"></div>
-        <div class="con__info">
-          <div class="con__title">
-            <h3 class="con__name">물어봅서</h3>
-            <p class="con__meta"><span class="tag tag--out">제출</span><span>해커톤과 공모전</span><span class="num">2026</span></p>
-            <p class="con__line">동네 데이터를 말로 물어보면 직접 계산해서 답해 줘요. 답에 쓴 숫자가 맞는지도 하나씩 확인해요.</p>
-            <div class="actions con__acts"><a class="btn btn--primary" href="/work/mureobopseo/">자세히 보기</a></div>
+    <div class="deck surround">
+      <div class="playback">
+        <button class="power" data-power data-pause="영상 멈춤" data-play="영상 재생" aria-label="영상 재생" type="button" hidden><svg class="icon icon--play" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m7 4 13 8-13 8z" stroke-linejoin="round" fill="currentColor"/></svg><svg class="icon icon--pause" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="3.5"/></svg></button>
+        <div class="transport" hidden>
+          <span data-time aria-hidden="true">0:00</span>
+          <div class="timeline">
+            <input data-position type="range" min="0" max="30" value="0" step="0.1" aria-label="영상 재생 위치">
           </div>
-          <dl class="figures con__facts">
-            <div><dt>대회</dt><dd>제주 AI·빅데이터 AI Agent 챌린지</dd></div>
-            <div><dt>쓰는 자료</dt><dd>제주데이터허브 8종</dd></div>
-            <div><dt>다루는 범위</dt><dd>읍면동 43곳</dd></div>
-          </dl>
+          <span aria-hidden="true">0:30</span>
         </div>
       </div>
-      <div class="con__side">
-        <div class="filter" role="group" aria-label="종류로 걸러 보기">
-          <button class="chip" type="button" data-q="전체" aria-pressed="true">전체</button>
-          <button class="chip" type="button" data-q="해커톤과 공모전" aria-pressed="false">해커톤과 공모전</button>
-          <button class="chip" type="button" data-q="제품" aria-pressed="false">제품</button>
-          <button class="chip" type="button" data-q="자동화" aria-pressed="false">자동화</button>
-          <button class="chip" type="button" data-q="연구와 실측" aria-pressed="false">연구와 실측</button>
-          <button class="chip" type="button" data-q="실험 기록" aria-pressed="false">실험 기록</button>
+      <div class="mode-set" role="group" aria-label="영상 표현 방식" hidden>
+        <button type="button" data-mode="0" aria-pressed="false"><svg class="icon icon--screen" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1.6"/><path d="m3 16 6-6 6 6m-1-1 3-3 5 5"/></svg>원본</button><button type="button" data-mode="1" aria-pressed="true"><svg class="icon icon--sweep" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5m0 8v5h-5m-8 0H3v-5M1 12h22"/></svg>스캔</button><button type="button" data-mode="2" aria-pressed="false"><svg class="icon icon--points" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="3" cy="3" r="0.8" stroke="none" fill="currentColor"/><circle cx="9" cy="3" r="0.8" stroke="none" fill="currentColor"/><circle cx="15" cy="3" r="1.25" stroke="none" fill="currentColor"/><circle cx="21" cy="3" r="1.25" stroke="none" fill="currentColor"/><circle cx="3" cy="9" r="0.8" stroke="none" fill="currentColor"/><circle cx="9" cy="9" r="0.8" stroke="none" fill="currentColor"/><circle cx="15" cy="9" r="1.25" stroke="none" fill="currentColor"/><circle cx="21" cy="9" r="1.25" stroke="none" fill="currentColor"/><circle cx="3" cy="15" r="0.8" stroke="none" fill="currentColor"/><circle cx="9" cy="15" r="0.8" stroke="none" fill="currentColor"/><circle cx="15" cy="15" r="1.25" stroke="none" fill="currentColor"/><circle cx="21" cy="15" r="1.25" stroke="none" fill="currentColor"/><circle cx="3" cy="21" r="0.8" stroke="none" fill="currentColor"/><circle cx="9" cy="21" r="0.8" stroke="none" fill="currentColor"/><circle cx="15" cy="21" r="1.25" stroke="none" fill="currentColor"/><circle cx="21" cy="21" r="1.25" stroke="none" fill="currentColor"/></svg>입자</button>
+      </div>
+      <a class="dive" href="#nunchi">작업 보기<svg class="icon icon--down" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+    </div>
+  </section>
+<section class="memory" id="nunchi" aria-labelledby="nunchi-title" data-handoff="start">
+    <div class="container memory__in">
+      <div class="memory__intro">
+        <div class="project-title">
+          <h2 id="nunchi-title">눈치</h2>
+          <span>공개 예정</span>
         </div>
-        <ol class="picks ruled">
-        <li><a class="pick" href="/work/mureobopseo/" data-slug="mureobopseo">
-          <span class="pick__num num">01</span>
-          <span class="pick__name">물어봅서</span>
-          <span></span>
-          <span class="pick__kind">해커톤과 공모전</span>
-        </a></li>
-        <li><a class="pick" href="/work/seance/" data-slug="seance">
-          <span class="pick__num num">02</span>
-          <span class="pick__name">Séance</span>
-          <span class="tag tag--in">라이브</span>
-          <span class="pick__kind">해커톤과 공모전</span>
-        </a></li>
-        <li><a class="pick" href="/work/page100/" data-slug="page100">
-          <span class="pick__num num">03</span>
-          <span class="pick__name">Page 100</span>
-          <span class="tag tag--in">라이브</span>
-          <span class="pick__kind">해커톤과 공모전</span>
-        </a></li>
-        <li><a class="pick" href="/work/make-dinner/" data-slug="make-dinner">
-          <span class="pick__num num">04</span>
-          <span class="pick__name">Make Dinner</span>
-          <span class="tag tag--in">라이브</span>
-          <span class="pick__kind">해커톤과 공모전</span>
-        </a></li>
-        <li><a class="pick" href="/work/bare-bones/" data-slug="bare-bones">
-          <span class="pick__num num">05</span>
-          <span class="pick__name">Bare Bones</span>
-          <span class="tag tag--in">라이브</span>
-          <span class="pick__kind">해커톤과 공모전</span>
-        </a></li>
-        <li><a class="pick" href="/work/heirloom/" data-slug="heirloom">
-          <span class="pick__num num">06</span>
-          <span class="pick__name">Heirloom</span>
-          <span class="tag tag--in">라이브</span>
-          <span class="pick__kind">해커톤과 공모전</span>
-        </a></li>
-        <li><a class="pick" href="/work/pathfinder/" data-slug="pathfinder">
-          <span class="pick__num num">07</span>
-          <span class="pick__name">Pathfinder</span>
-          <span></span>
-          <span class="pick__kind">해커톤과 공모전</span>
-        </a></li>
-        <li><a class="pick" href="/work/handover/" data-slug="handover">
-          <span class="pick__num num">08</span>
-          <span class="pick__name">Handover</span>
-          <span></span>
-          <span class="pick__kind">해커톤과 공모전</span>
-        </a></li>
-        <li><a class="pick" href="/work/footnote/" data-slug="footnote">
-          <span class="pick__num num">09</span>
-          <span class="pick__name">Footnote</span>
-          <span></span>
-          <span class="pick__kind">해커톤과 공모전</span>
-        </a></li>
-        <li><a class="pick" href="/work/roadschool/" data-slug="roadschool">
-          <span class="pick__num num">10</span>
-          <span class="pick__name">로드스쿨</span>
-          <span></span>
-          <span class="pick__kind">해커톤과 공모전</span>
-        </a></li>
-        <li><a class="pick" href="/work/olpark30/" data-slug="olpark30">
-          <span class="pick__num num">11</span>
-          <span class="pick__name">올팍 30분</span>
-          <span class="tag tag--in">라이브</span>
-          <span class="pick__kind">해커톤과 공모전</span>
-        </a></li>
-        <li><a class="pick" href="/work/thesis-redteam/" data-slug="thesis-redteam">
-          <span class="pick__num num">12</span>
-          <span class="pick__name">가설 레드팀</span>
-          <span></span>
-          <span class="pick__kind">해커톤과 공모전</span>
-        </a></li>
-        <li><a class="pick" href="/work/pawrelay/" data-slug="pawrelay">
-          <span class="pick__num num">13</span>
-          <span class="pick__name">PawRelay</span>
-          <span class="tag tag--in">출시</span>
-          <span class="pick__kind">제품</span>
-        </a></li>
-        <li><a class="pick" href="/work/mesh/" data-slug="mesh">
-          <span class="pick__num num">14</span>
-          <span class="pick__name">맥 미니 4대 영상 생성</span>
-          <span></span>
-          <span class="pick__kind">연구와 실측</span>
-        </a></li>
-        <li><a class="pick" href="/work/f301/" data-slug="f301">
-          <span class="pick__num num">15</span>
-          <span class="pick__name">F301</span>
-          <span></span>
-          <span class="pick__kind">연구와 실측</span>
-        </a></li>
-        <li><a class="pick" href="/work/blog-auto/" data-slug="blog-auto">
-          <span class="pick__num num">16</span>
-          <span class="pick__name">블로그 자동 발행</span>
-          <span class="tag tag--in">운영 중</span>
-          <span class="pick__kind">자동화</span>
-        </a></li>
-        <li><a class="pick" href="/work/video-pipeline/" data-slug="video-pipeline">
-          <span class="pick__num num">17</span>
-          <span class="pick__name">영상 제작 파이프라인</span>
-          <span class="tag tag--in">운영 중</span>
-          <span class="pick__kind">자동화</span>
-        </a></li>
-        <li><a class="pick" href="/work/skillsets/" data-slug="skillsets">
-          <span class="pick__num num">18</span>
-          <span class="pick__name">Claude Code 스킬셋</span>
-          <span></span>
-          <span class="pick__kind">연구와 실측</span>
-        </a></li>
-        <li><a class="pick" href="/work/handoff-proof/" data-slug="handoff-proof">
-          <span class="pick__num num">19</span>
-          <span class="pick__name">Handoff Proof</span>
-          <span></span>
-          <span class="pick__kind">연구와 실측</span>
-        </a></li>
-        <li><a class="pick" href="/work/krx/" data-slug="krx">
-          <span class="pick__num num">20</span>
-          <span class="pick__name">KRX 스크리너와 매매 봇</span>
-          <span></span>
-          <span class="pick__kind">실험 기록</span>
-        </a></li>
-        <li><a class="pick" href="/work/trading-lab/" data-slug="trading-lab">
-          <span class="pick__num num">21</span>
-          <span class="pick__name">수익화 봇 실험</span>
-          <span></span>
-          <span class="pick__kind">실험 기록</span>
-        </a></li>
-        <li><a class="pick" href="/work/waning-moon/" data-slug="waning-moon">
-          <span class="pick__num num">22</span>
-          <span class="pick__name">잔월의 서약</span>
-          <span></span>
-          <span class="pick__kind">실험 기록</span>
-        </a></li>
-        <li><a class="pick" href="/work/history-exam/" data-slug="history-exam">
-          <span class="pick__num num">23</span>
-          <span class="pick__name">한국사 실전 시험실</span>
-          <span class="tag tag--in">라이브</span>
-          <span class="pick__kind">제품</span>
-        </a></li>
-        <li><a class="pick" href="/work/rl-swarm/" data-slug="rl-swarm">
-          <span class="pick__num num">24</span>
-          <span class="pick__name">RL-Swarm 맥 설치 스크립트</span>
-          <span></span>
-          <span class="pick__kind">실험 기록</span>
-        </a></li>
-        </ol>
+        <p class="lead">Claude Code에서 내린 결정을 Codex에서 이유까지 찾아주는 도구를 만들고 있어요.</p>
+      </div>
+      <figure class="press">
+        <div class="print">
+          <img class="print__art" src="/assets/work/moonlight.webp" alt="보름달 아래 등을 든 사람들이 걷는 가상의 축제 안내장" width="1024" height="1536" loading="lazy">
+          <div class="print__title" aria-hidden="true" hidden>달빛축제</div>
+          <div class="print__mono" aria-hidden="true"></div>
+        </div>
+        <figcaption>가상 인계 예시예요. 그림은 AI로 만들었어요.</figcaption>
+      </figure>
+      <div class="memory__story">
+        <div class="memory__lines" aria-live="polite" aria-atomic="true">
+          <div data-scene="start">
+            <p class="source">Claude Code에서 내린 결정</p>
+            <p class="dialogue">“프린터가 흑백 전용이니까 안내장은 흑백으로 하자. 제목은 나중에 정하고.”</p>
+          </div>
+          <div data-scene="recall" hidden>
+            <p class="source">Codex의 새 대화</p>
+            <p class="dialogue">“안내장 어디까지 했더라?”</p>
+            <p class="reply">프린터가 흑백 전용이라 흑백으로 인쇄하기로 했어요. 이제 제목만 정하면 돼요.</p>
+          </div>
+          <div data-scene="done" hidden>
+            <p class="source">다시 Claude Code에서</p>
+            <p class="dialogue">제목은 ‘달빛축제’로 정했어요. 처음에 정한 흑백 인쇄도 그대로예요.</p>
+            <p class="reply">눈치가 동기화하는 건 결정 기록이에요. 안내장 파일은 따로 옮겨요.</p>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn--primary" type="button" data-next hidden><span>Codex에서 이어가기</span><svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg><svg class="icon icon--reset" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8a8 8 0 1 1-1 7M5 3v5h5"/></svg></button>
+          <a class="text-link" href="/work/nunchi/">눈치 소개</a>
+        </div>
       </div>
     </div>
-  </div>
-  <script type="application/json" id="works">[{"slug":"mureobopseo","name":"물어봅서","line":"동네 데이터를 말로 물어보면 직접 계산해서 답해 줘요. 답에 쓴 숫자가 맞는지도 하나씩 확인해요.","lead":"제주 주민이 지도에서 동네를 누르거나 한 줄로 물어보면, 제주데이터허브 자료 중에 필요한 걸 받아서 코드로 계산하고 짧은 한국어로 답해 줘요.","k":"contest","kind":"해커톤과 공모전","year":2026,"status":"제출","state":"out","img":true,"yt":"QegpU0ibnRc","facts":[["대회","제주 AI·빅데이터 AI Agent 챌린지"],["쓰는 자료","제주데이터허브 8종"],["다루는 범위","읍면동 43곳"]],"link":null,"text":"물어봅서 동네 데이터를 말로 물어보면 직접 계산해서 답해 줘요. 답에 쓴 숫자가 맞는지도 하나씩 확인해요. 제주 주민이 지도에서 동네를 누르거나 한 줄로 물어보면, 제주데이터허브 자료 중에 필요한 걸 받아서 코드로 계산하고 짧은 한국어로 답해 줘요. 답마다 질문을 어떻게 이해했는지, 답에 쓴 숫자가 계산값과 맞는지를 같이 보여 줘요. 자료에 없는 주제는 지어내지 않고, 대신 물어볼 수 있는 질문을 알려 줘요. 대회 제주 ai·빅데이터 ai agent 챌린지 쓰는 자료 제주데이터허브 8종 다루는 범위 읍면동 43곳 숫자 검증 예시 답 29개의 숫자 200개 모두 일치"},{"slug":"seance","name":"Séance","line":"코드 한 줄을 고르면 그 줄의 git 기록만 가지고 왜 그렇게 짰는지 답해요. 인용이 진짜인지도 검사해요.","lead":"코드 한 줄을 고르면 그 줄을 거쳐 간 커밋을 모아 장부를 만들고, 원작자의 목소리로 왜 이렇게 짰는지 답해요.","k":"contest","kind":"해커톤과 공모전","year":2026,"status":"라이브","state":"in","img":true,"yt":"pHCNYkefrOI","facts":[["대회","Kiroween 2026, Costume Contest 부문"],["검증 방식","인용한 커밋과 문장을 코드로 대조"],["만든 도구","Kiro"]],"link":["라이브 열기","https://seance-kiro.onrender.com"],"text":"séance 코드 한 줄을 고르면 그 줄의 git 기록만 가지고 왜 그렇게 짰는지 답해요. 인용이 진짜인지도 검사해요. 코드 한 줄을 고르면 그 줄을 거쳐 간 커밋을 모아 장부를 만들고, 원작자의 목소리로 왜 이렇게 짰는지 답해요. 답에 나오는 주장은 전부 커밋을 인용해야 해요. 그 해시와 문장이 실제 기록에 있는지는 모델이 아니라 검사기가 대조하고, 없는 인용은 이유와 함께 지워져요. 대회 kiroween 2026, costume contest 부문 검증 방식 인용한 커밋과 문장을 코드로 대조 만든 도구 kiro"},{"slug":"page100","name":"Page 100","line":"옛날 텔레텍스트를 되살려 봤어요. 오늘 뉴스와 날씨를 40열 24행 화면에서 세 자리 숫자로 넘겨 봐요.","lead":"뉴스, 날씨, 환율, 지진, 달의 위상을 옛 텔레텍스트 화면 규격 그대로 보여 줘요. 세 자리 페이지 번호를 치면 그 페이지로 넘어가요.","k":"contest","kind":"해커톤과 공모전","year":2026,"status":"라이브","state":"in","img":true,"yt":"emK-JwUHP4U","facts":[["대회","Kiroween 2026, Resurrection 부문"],["화면 규격","40열 24행, 8색"],["분량","30페이지, 43화면"]],"link":["라이브 열기","https://page100-kiro.onrender.com"],"text":"page 100 옛날 텔레텍스트를 되살려 봤어요. 오늘 뉴스와 날씨를 40열 24행 화면에서 세 자리 숫자로 넘겨 봐요. 뉴스, 날씨, 환율, 지진, 달의 위상을 옛 텔레텍스트 화면 규격 그대로 보여 줘요. 세 자리 페이지 번호를 치면 그 페이지로 넘어가요. 규격을 지키는지 검사기가 모든 화면을 확인해요. 스크립트를 꺼도 읽을 수 있어요. 대회 kiroween 2026, resurrection 부문 화면 규격 40열 24행, 8색 분량 30페이지, 43화면 첫 방문 전송량 11,515바이트 단위와 속성 테스트 1,211개"},{"slug":"make-dinner","name":"Make Dinner","line":"레시피를 붙여 넣으면 모든 요리가 동시에 따뜻하게 끝나도록 순서를 짜 줘요.","lead":"빌드 시스템이 의존성을 계산하는 방식을 부엌으로 옮겨 봤어요. 화구와 오븐 수, 요리하는 사람 수를 넣으면 언제 뭘 시작해야 하는지 계산해 줘요.","k":"contest","kind":"해커톤과 공모전","year":2026,"status":"라이브","state":"in","img":true,"yt":"u6hX7Y6fl2M","facts":[["대회","Kiroween 2026, Frankenstein 부문"],["샘플 저녁","5개"],["예시","일요일 로스트 4가지 요리, 17단계, 1시간 55분"]],"link":["라이브 열기","https://make-dinner-kiro.onrender.com"],"text":"make dinner 레시피를 붙여 넣으면 모든 요리가 동시에 따뜻하게 끝나도록 순서를 짜 줘요. 빌드 시스템이 의존성을 계산하는 방식을 부엌으로 옮겨 봤어요. 화구와 오븐 수, 요리하는 사람 수를 넣으면 언제 뭘 시작해야 하는지 계산해 줘요. 중간에 고기가 덜 익어서 시간을 늘리면, 영향받는 단계만 다시 계산해서 상 차리는 시각을 고쳐 줘요. 대회 kiroween 2026, frankenstein 부문 샘플 저녁 5개 예시 일요일 로스트 4가지 요리, 17단계, 1시간 55분 스펙 작업 230개 중 230개 완료"},{"slug":"bare-bones","name":"Bare Bones","line":"결정표 하나만 쓰면 질문형 앱이 돼요. 빠진 경우나 서로 부딪히는 규칙은 검사기가 찾아 줘요.","lead":"\"이건 어느 통에 버리지?\" 같은 판단을 표로 적어 두면, 가장 적은 질문으로 답에 닿는 순서를 엔진이 정해 줘요.","k":"contest","kind":"해커톤과 공모전","year":2026,"status":"라이브","state":"in","img":true,"yt":"DINqS8hQrLo","facts":[["대회","Kiroween 2026, Skeleton Crew 부문"],["분리배출 표","960가지 조합, 규칙 33개, 빈틈 0, 충돌 0"],["라이선스 표","32가지 조합, 규칙 7개, 빈틈 0, 충돌 0"]],"link":["라이브 열기","https://seunghyeon1004.github.io/bare-bones-kiro/"],"text":"bare bones 결정표 하나만 쓰면 질문형 앱이 돼요. 빠진 경우나 서로 부딪히는 규칙은 검사기가 찾아 줘요. \"이건 어느 통에 버리지?\" 같은 판단을 표로 적어 두면, 가장 적은 질문으로 답에 닿는 순서를 엔진이 정해 줘요. 같은 뼈대에서 분리배출 안내와 라이선스 고르기, 이렇게 앱 두 개가 나왔어요. 두 앱은 파일 3개만 달라요. 대회 kiroween 2026, skeleton crew 부문 분리배출 표 960가지 조합, 규칙 33개, 빈틈 0, 충돌 0 라이선스 표 32가지 조합, 규칙 7개, 빈틈 0, 충돌 0 두 앱의 차이 파일 3개"},{"slug":"heirloom","name":"Heirloom","line":"정해 둔 기간 동안 안부 확인이 끊기면 상속인이 자기 몫을 찾아갈 수 있는 솔라나 금고예요.","lead":"소유자가 SOL을 금고에 넣고 상속인과 비율을 정해 둬요. 주기적으로 안부를 확인하지 않으면, 유예 기간이 지난 뒤 상속인이 자기 몫을 청구할 수 있어요.","k":"contest","kind":"해커톤과 공모전","year":2026,"status":"라이브","state":"in","img":true,"yt":"LiBoJAFgH70","facts":[["대회","MLH Solana Hackathon"],["배포","솔라나 devnet, 시험용 SOL"],["성격","시제품이고 법적 유언은 아니에요"]],"link":["라이브 열기","https://heirloom-nine-gray.vercel.app"],"text":"heirloom 정해 둔 기간 동안 안부 확인이 끊기면 상속인이 자기 몫을 찾아갈 수 있는 솔라나 금고예요. 소유자가 sol을 금고에 넣고 상속인과 비율을 정해 둬요. 주기적으로 안부를 확인하지 않으면, 유예 기간이 지난 뒤 상속인이 자기 몫을 청구할 수 있어요. claude는 안부 알림을 쓰고 서명하기 전에 거래 내용을 쉬운 말로 설명해 주기만 해요. 자금을 옮기거나 타이머를 되돌릴 수는 없어요. 대회 mlh solana hackathon 배포 솔라나 devnet, 시험용 sol 성격 시제품이고 법적 유언은 아니에요"},{"slug":"pathfinder","name":"Pathfinder","line":"1997년에 화성 탐사선을 멈춰 세운 버그를 QNX 8.0에서 다시 일으키고, 자동으로 잡아내요.","lead":"QNX 커널 트레이스를 읽고 뭐가 잘못됐는지, 왜 그런지, 어떻게 고치면 되는지 알려 줘요. 주장마다 증거가 되는 트레이스 이벤트를 가리켜요.","k":"contest","kind":"해커톤과 공모전","year":2026,"status":"제출","state":"out","img":true,"yt":"BSZ6h-TZpr0","facts":[["대회","QNX 해커톤, Developer Tooling 부문"],["검증 환경","QNX SDP 8.0 가상 머신에서 기록한 실제 트레이스"],["찾는 문제","우선순위 역전, 교착, 마감 누락, CPU 기아"]],"link":["저장소","https://github.com/seunghyeon1004/pathfinder-qnx"],"text":"pathfinder 1997년에 화성 탐사선을 멈춰 세운 버그를 qnx 8.0에서 다시 일으키고, 자동으로 잡아내요. qnx 커널 트레이스를 읽고 뭐가 잘못됐는지, 왜 그런지, 어떻게 고치면 되는지 알려 줘요. 주장마다 증거가 되는 트레이스 이벤트를 가리켜요. 우선순위 역전, 메시지 교착, 마감 누락을 찾아서 원인과 결과로 이어 주고, 파일 하나짜리 타임라인 보고서를 만들어요. 대회 qnx 해커톤, developer tooling 부문 검증 환경 qnx sdp 8.0 가상 머신에서 기록한 실제 트레이스 찾는 문제 우선순위 역전, 교착, 마감 누락, cpu 기아"},{"slug":"handover","name":"Handover","line":"팀에서 한 사람만 아는 일을 찾아내고, 그 사람이 자리를 비울 때 인수인계 문서를 만들어 줘요.","lead":"Jira와 Confluence 활동을 보고 지식이 한 사람에게 몰린 영역을 찾아요. 누가 자리를 비우면 진행 중인 일, 댓글에 묻힌 결정, 대신 물어볼 사람을 묶어서 인수인계 키트를 만들어요.","k":"contest","kind":"해커톤과 공모전","year":2026,"status":"제출","state":"out","img":true,"yt":"4RExDCLApl8","facts":[["대회","Atlassian Codegeist 2026"],["플랫폼","Forge, Rovo 에이전트, MCP"],["시연 데이터","이슈 74개, 문서 14개, 가상 인물 5명"]],"link":["저장소","https://github.com/seunghyeon1004/handover-codegeist"],"text":"handover 팀에서 한 사람만 아는 일을 찾아내고, 그 사람이 자리를 비울 때 인수인계 문서를 만들어 줘요. jira와 confluence 활동을 보고 지식이 한 사람에게 몰린 영역을 찾아요. 누가 자리를 비우면 진행 중인 일, 댓글에 묻힌 결정, 대신 물어볼 사람을 묶어서 인수인계 키트를 만들어요. 키트는 confluence 페이지와 jira 후속 작업으로 발행돼요. 발행하기 전에는 꼭 사람이 확인해요. 대회 atlassian codegeist 2026 플랫폼 forge, rovo 에이전트, mcp 시연 데이터 이슈 74개, 문서 14개, 가상 인물 5명"},{"slug":"footnote","name":"Footnote","line":"AI가 답할 때마다 사용료를 조금씩 걷어서, 실제로 인용된 출처에 나눠 줘요.","lead":"답변마다 0.25~1달러의 지식 사용료를 붙이고, 기여도를 재서 출처에 PayPal로 나눠 줘요. 아직 가입하지 않은 작성자의 몫은 장부에 보관해 뒀다가, 소유를 증명하면 지급해요.","k":"contest","kind":"해커톤과 공모전","year":2026,"status":"제출","state":"out","img":true,"yt":"ybIdb08caAo","facts":[["대회","PayPal 해커톤, NEAR 해커톤"],["결제","PayPal 샌드박스, NEAR 테스트넷"],["라이선스","MIT"]],"link":["저장소","https://github.com/seunghyeon1004/footnote"],"text":"footnote ai가 답할 때마다 사용료를 조금씩 걷어서, 실제로 인용된 출처에 나눠 줘요. 답변마다 0.25~1달러의 지식 사용료를 붙이고, 기여도를 재서 출처에 paypal로 나눠 줘요. 아직 가입하지 않은 작성자의 몫은 장부에 보관해 뒀다가, 소유를 증명하면 지급해요. 인용한 페이지에 \"나에게 전부 보내라\" 같은 주입 문구가 있으면 걸러내고 영수증에 표시해요. near 해커톤에서는 near 지급 경로를 더했어요. 대회 paypal 해커톤, near 해커톤 결제 paypal 샌드박스, near 테스트넷 라이선스 mit"},{"slug":"roadschool","name":"로드스쿨","line":"달리는 차를 교실로 만들었어요. 뒷좌석 아이가 지금 지나는 곳 이야기를 목소리로 들어요.","lead":"차가 지나는 장소에 맞춘 문제를 음성으로 내고, 아이는 말로 답해요. 달리는 동안에는 음성만 쓰고, 화면 터치는 차가 섰을 때만 열려요.","k":"contest","kind":"해커톤과 공모전","year":2026,"status":"제출","state":"out","img":true,"yt":"t3vJy4xiwxs","facts":[["대회","현대자동차그룹 차량용 앱 개발 공모전"],["형태","웹 시제품, 주행 시뮬레이션"],["시연 경로","서울 잠실에서 강릉 경포"]],"link":["저장소","https://github.com/seunghyeon1004/roadschool"],"text":"로드스쿨 달리는 차를 교실로 만들었어요. 뒷좌석 아이가 지금 지나는 곳 이야기를 목소리로 들어요. 차가 지나는 장소에 맞춘 문제를 음성으로 내고, 아이는 말로 답해요. 달리는 동안에는 음성만 쓰고, 화면 터치는 차가 섰을 때만 열려요. 서울 잠실에서 강릉 경포까지 가는 길을 시뮬레이션한 웹 시제품이에요. 도착하면 부모에게 \"오늘 배운 지도\"를 보여 줘요. 대회 현대자동차그룹 차량용 앱 개발 공모전 형태 웹 시제품, 주행 시뮬레이션 시연 경로 서울 잠실에서 강릉 경포"},{"slug":"olpark30","name":"올팍 30분","line":"공연 끝나고 주차장에서 기다리는 시간을 올림픽공원 산책으로 바꿔 줘요.","lead":"공공데이터로 공연 뒤 출차 대기 시간을 추정하고, 그 시간에 맞는 공원 산책 코스를 권해 줘요. 휴대폰 화면에 맞춘 웹앱이에요.","k":"contest","kind":"해커톤과 공모전","year":2026,"status":"라이브","state":"in","yt":null,"facts":[["대회","한국체육산업개발 공공데이터 활용 경진대회"],["자료","공공데이터포털 입출차 기록, 공연 정보"],["형태","정적 웹앱"]],"link":["라이브 열기","https://seunghyeon1004.github.io/olpark30/"],"text":"올팍 30분 공연 끝나고 주차장에서 기다리는 시간을 올림픽공원 산책으로 바꿔 줘요. 공공데이터로 공연 뒤 출차 대기 시간을 추정하고, 그 시간에 맞는 공원 산책 코스를 권해 줘요. 휴대폰 화면에 맞춘 웹앱이에요. 분석 결과는 미리 계산해 두고, 실시간 주차 대수만 기관의 공개 주소에서 받아 와요. 대회 한국체육산업개발 공공데이터 활용 경진대회 자료 공공데이터포털 입출차 기록, 공연 정보 형태 정적 웹앱"},{"slug":"thesis-redteam","name":"가설 레드팀","line":"투자 가설에 깔린 사실을 미국 공시 원문으로 다시 계산해서, 틀린 전제를 걸러내요.","lead":"SEC 원공시를 받아서 자사주 매입, 주식 수, 순이익 같은 사실을 코드로 검산해요. 언어 모델과 가격 데이터는 쓰지 않아요.","k":"contest","kind":"해커톤과 공모전","year":2026,"status":"제출","state":"out","yt":null,"facts":[["대회","KIC AI 에이전트 공모전"],["자료","SEC EDGAR 원공시, 기준일까지 공개된 것만"],["구현","파이썬 표준 라이브러리"]],"link":["저장소 보기","https://github.com/seunghyeon1004/thesis-redteam-live"],"text":"가설 레드팀 투자 가설에 깔린 사실을 미국 공시 원문으로 다시 계산해서, 틀린 전제를 걸러내요. sec 원공시를 받아서 자사주 매입, 주식 수, 순이익 같은 사실을 코드로 검산해요. 언어 모델과 가격 데이터는 쓰지 않아요. 깨진 전제가 풀리지 않으면 보고서를 제출할 수 없게 막는 관문과, 고칠 수 없는 기록 장부를 같이 만들었어요. 대회 kic ai 에이전트 공모전 자료 sec edgar 원공시, 기준일까지 공개된 것만 구현 파이썬 표준 라이브러리"},{"slug":"pawrelay","name":"PawRelay","line":"가족이 같이 반려동물을 돌볼 때 밥, 약, 산책을 누가 했는지 한곳에 남겨요.","lead":"급여, 물, 투약, 산책, 배변, 증상, 병원 기록을 가족이 같이 적고 넘겨받는 안드로이드 앱이에요.","k":"product","kind":"제품","year":2026,"status":"출시","state":"in","img":true,"yt":null,"facts":[["배포","구글 플레이"],["2026년 8월 8일 기록","177개 국가와 지역에 버전 38 제공"],["만든 범위","앱, 서버, 법적 고지 페이지"]],"link":["앱 소개 페이지","/pawrelay/"],"text":"pawrelay 가족이 같이 반려동물을 돌볼 때 밥, 약, 산책을 누가 했는지 한곳에 남겨요. 급여, 물, 투약, 산책, 배변, 증상, 병원 기록을 가족이 같이 적고 넘겨받는 안드로이드 앱이에요. 기획부터 구글 플레이 출시, 약관과 개인정보 처리방침, 계정 삭제 절차까지 혼자 만들고 운영했어요. 배포 구글 플레이 2026년 8월 8일 기록 177개 국가와 지역에 버전 38 제공 만든 범위 앱, 서버, 법적 고지 페이지"},{"slug":"mesh","name":"맥 미니 4대 영상 생성","line":"맥 미니 4대를 썬더볼트로 묶어서, 한 대로는 버거운 영상 모델을 나눠 돌려 봤어요.","lead":"맥 미니 M4 Pro 4대를 썬더볼트 5 케이블 6가닥으로 서로 전부 잇고, 영상 생성 모델 MiniMax H3를 나눠서 돌렸어요.","k":"research","kind":"연구와 실측","year":2026,"status":"공개","state":"out","img":true,"yt":"UWLWwA30DeU","facts":[["장비","맥 미니 M4 Pro 24GB 4대"],["3초 영상, 1대","338.2초"],["3초 영상, 2대","209.0초"]],"link":["비교 영상 보기","https://youtube.com/shorts/9YtuoVPRdM0"],"text":"맥 미니 4대 영상 생성 맥 미니 4대를 썬더볼트로 묶어서, 한 대로는 버거운 영상 모델을 나눠 돌려 봤어요. 맥 미니 m4 pro 4대를 썬더볼트 5 케이블 6가닥으로 서로 전부 잇고, 영상 생성 모델 minimax h3를 나눠서 돌렸어요. 빨리 만드는 것보다, 어느 맥도 과부하 없이 30초 영상을 만들어 내는 게 목표였어요. 실측값과 빠지기 쉬운 함정은 스크립트와 함께 공개했어요. 장비 맥 미니 m4 pro 24gb 4대 3초 영상, 1대 338.2초 3초 영상, 2대 209.0초 3초 영상, 3대 164.8초"},{"slug":"f301","name":"F301","line":"수익이 안 난 매매 전략이에요. 누구나 다시 계산해 볼 수 있게 마이너스 결과 그대로 남겼어요.","lead":"미국 레버리지 ETF 전략을 끝까지 검증해 보고 기각했어요. 원자료에서 따로 다시 계산해서 숫자가 맞는지도 확인했어요.","k":"research","kind":"연구와 실측","year":2026,"status":"공개","state":"out","img":true,"yt":null,"facts":[["거래 수","190건"],["기본 누적 수익률","-24.24%"],["같은 기간 UPRO 보유","+26.40%"]],"link":["저장소 보기","https://github.com/seunghyeon1004/stock-ai-negative-results-reproducibility"],"text":"f301 수익이 안 난 매매 전략이에요. 누구나 다시 계산해 볼 수 있게 마이너스 결과 그대로 남겼어요. 미국 레버리지 etf 전략을 끝까지 검증해 보고 기각했어요. 원자료에서 따로 다시 계산해서 숫자가 맞는지도 확인했어요. 수익 전략이 아니에요. 실패를 감추지 않고, 누구나 다시 따져 볼 수 있는 형태로 남긴 연구 기록이에요. 거래 수 190건 기본 누적 수익률 -24.24% 같은 기간 upro 보유 +26.40% 독립 재계산 불일치 0건"},{"slug":"blog-auto","name":"블로그 자동 발행","line":"글마다 공식 자료를 먼저 모으고, 검수를 통과한 글만 올려요.","lead":"네이버 블로그에는 한국어로, 구글 블로거에는 영어로 올려요. 주제 고르기, 근거 찾기, 쓰기, 검수를 따로 나눠서 자동으로 돌려요.","k":"auto","kind":"자동화","year":2026,"status":"운영 중","state":"in","yt":null,"facts":[["발행처","네이버 블로그, 구글 블로거"],["코드","비공개"]],"link":["네이버 블로그","https://blog.naver.com/seunghyeonlab"],"text":"블로그 자동 발행 글마다 공식 자료를 먼저 모으고, 검수를 통과한 글만 올려요. 네이버 블로그에는 한국어로, 구글 블로거에는 영어로 올려요. 주제 고르기, 근거 찾기, 쓰기, 검수를 따로 나눠서 자동으로 돌려요. 발행에 실패하면 원인을 기록하고 같은 입력으로 다시 확인해요. 코드는 비공개이고, 결과물은 블로그에서 볼 수 있어요. 발행처 네이버 블로그, 구글 블로거 코드 비공개"},{"slug":"video-pipeline","name":"영상 제작 파이프라인","line":"대본 파일 하나만 있으면 화면, 자막, 내레이션, 효과음까지 코드로 영상이 만들어져요.","lead":"화면 캡처와 대본을 넣으면 커서 움직임, 확대, 자막, 음성을 코드로 합쳐 줘요. 같은 입력이면 같은 영상이 나오는지 두 번 렌더해서 비교해요.","k":"auto","kind":"자동화","year":2026,"status":"운영 중","state":"in","yt":"ybIdb08caAo","facts":[["렌더","HyperFrames, Remotion, ffmpeg"],["검사","두 번 렌더 일치, 한 프레임 깜빡임, 음량"],["코드","비공개"]],"link":null,"text":"영상 제작 파이프라인 대본 파일 하나만 있으면 화면, 자막, 내레이션, 효과음까지 코드로 영상이 만들어져요. 화면 캡처와 대본을 넣으면 커서 움직임, 확대, 자막, 음성을 코드로 합쳐 줘요. 같은 입력이면 같은 영상이 나오는지 두 번 렌더해서 비교해요. 이 페이지에 있는 해커톤 시연 영상들이 이 파이프라인으로 만든 거예요. 깜빡임, 음량, 자막이 맞는지는 자동으로 검사해요. 렌더 hyperframes, remotion, ffmpeg 검사 두 번 렌더 일치, 한 프레임 깜빡임, 음량 코드 비공개"},{"slug":"skillsets","name":"Claude Code 스킬셋","line":"Claude Code 스킬을 어떻게 고르고 이어 붙일지 정리한 판단 체계예요. 한국어와 영어로 만들었어요.","lead":"스킬 패키지의 메타데이터를 검토하고, 어떤 요청을 어디로 보낼지 정하는 경로를 매번 같은 결과로 만들어 내는 시스템이에요.","k":"research","kind":"연구와 실측","year":2026,"status":"보관","state":"out","yt":null,"facts":[["단계","기술 미리보기"],["경로","20개 모두 검토 보류"],["코드","보관"]],"link":null,"text":"claude code 스킬셋 claude code 스킬을 어떻게 고르고 이어 붙일지 정리한 판단 체계예요. 한국어와 영어로 만들었어요. 스킬 패키지의 메타데이터를 검토하고, 어떤 요청을 어디로 보낼지 정하는 경로를 매번 같은 결과로 만들어 내는 시스템이에요. 기술 미리보기 단계에서 멈췄어요. 20개 경로 모두 검토 보류 상태로 뒀고, 실행 가능하다고 표시한 경로는 없어요. 단계 기술 미리보기 경로 20개 모두 검토 보류 코드 보관"},{"slug":"handoff-proof","name":"Handoff Proof","line":"남한테 넘길 파이썬 프로그램이 진짜 돌아가는지 새 환경에서 돌려 보고, 그 증거를 묶어 줘요.","lead":"로컬에서 도는 공개 모델이 소스를 읽고 실행 방법을 제안하면, 사람이 확인한 다음 새 폴더와 가상 환경에서 실제로 돌려 봐요.","k":"research","kind":"연구와 실측","year":2026,"status":"공개","state":"out","yt":null,"facts":[["계기","DEV Hacktoberfest 오픈소스 AI 챌린지"],["모델","로컬 Qwen, 클라우드 키 없음"],["구현","파이썬 표준 라이브러리"]],"link":["저장소 보기","https://github.com/seunghyeon1004/handoff-proof"],"text":"handoff proof 남한테 넘길 파이썬 프로그램이 진짜 돌아가는지 새 환경에서 돌려 보고, 그 증거를 묶어 줘요. 로컬에서 도는 공개 모델이 소스를 읽고 실행 방법을 제안하면, 사람이 확인한 다음 새 폴더와 가상 환경에서 실제로 돌려 봐요. 프로그램이 실패하거나 결과물이 틀리면, 종료 코드가 0이어도 실패로 남겨요. 고객이나 판매 실적은 없는 시제품이에요. 계기 dev hacktoberfest 오픈소스 ai 챌린지 모델 로컬 qwen, 클라우드 키 없음 구현 파이썬 표준 라이브러리"},{"slug":"krx","name":"KRX 스크리너와 매매 봇","line":"국내 주식을 골라서 자동으로 사고팔던 봇이에요. 2026년 5월에 운영을 끝냈어요.","lead":"종목 스크리너와 실시간 자동매매 봇을 만들어서 운영했어요. 그때 쓰던 대시보드는 그대로 남겨 뒀어요.","k":"archive","kind":"실험 기록","year":2026,"status":"종료","state":"out","yt":null,"facts":[["종료일","2026년 5월 7일"],["코드","비공개 보관"]],"link":["당시 대시보드","/krx-dashboard.html"],"text":"krx 스크리너와 매매 봇 국내 주식을 골라서 자동으로 사고팔던 봇이에요. 2026년 5월에 운영을 끝냈어요. 종목 스크리너와 실시간 자동매매 봇을 만들어서 운영했어요. 그때 쓰던 대시보드는 그대로 남겨 뒀어요. 2026년 5월 7일에 운영을 전부 끝냈어요. 코드는 비공개로 보관하고 있어요. 종료일 2026년 5월 7일 코드 비공개 보관"},{"slug":"trading-lab","name":"수익화 봇 실험","line":"예측 시장, 펀딩비, 차익거래 봇을 차례로 만들어 검증해 봤는데, 통과한 전략이 없어서 접었어요.","lead":"비트코인 신호 봇, 예측 시장 봇, 펀딩비 차익, 탈중앙 거래소 차익 감시를 차례로 만들고 같은 기준으로 검증했어요.","k":"archive","kind":"실험 기록","year":2026,"status":"종료","state":"out","yt":null,"facts":[["2026년 11월 재검토","수익 입증 전략 0개"],["코드","비공개 보관"]],"link":["당시 대시보드","/dashboard.html"],"text":"수익화 봇 실험 예측 시장, 펀딩비, 차익거래 봇을 차례로 만들어 검증해 봤는데, 통과한 전략이 없어서 접었어요. 비트코인 신호 봇, 예측 시장 봇, 펀딩비 차익, 탈중앙 거래소 차익 감시를 차례로 만들고 같은 기준으로 검증했어요. 2026년 11월에 다시 검토해 보니 수익이 입증된 전략은 0개였어요. 그 결과를 숨기지 않고 기록으로 남겨요. 2026년 11월 재검토 수익 입증 전략 0개 코드 비공개 보관"},{"slug":"waning-moon","name":"잔월의 서약","line":"다크 판타지 액션 게임을 만들다가 2026년 10월에 멈췄어요. 기록만 남겨 뒀어요.","lead":"탐험, 장비 파밍, 이야기를 묶은 벨트 액션 게임이에요. 웹 버전으로 시작했다가 유니티 모바일로 방향을 바꿨어요.","k":"archive","kind":"실험 기록","year":2026,"status":"종료","state":"out","img":true,"yt":null,"facts":[["계기","OpenAI Game Builders Seoul, 트랙 1"],["종료일","2026년 10월 19일"],["남긴 것","기획과 결정 기록, 화면 308장"]],"link":["웹 버전 저장소","https://github.com/seunghyeon1004/waning-moon-oath-bell-of-ash"],"text":"잔월의 서약 다크 판타지 액션 게임을 만들다가 2026년 10월에 멈췄어요. 기록만 남겨 뒀어요. 탐험, 장비 파밍, 이야기를 묶은 벨트 액션 게임이에요. 웹 버전으로 시작했다가 유니티 모바일로 방향을 바꿨어요. 사람이 끝까지 이어서 플레이해 보는 검증과 실제 기기 검증을 마치지 못했고, 2026년 10월 19일에 개발을 끝냈어요. 계기 openai game builders seoul, 트랙 1 종료일 2026년 10월 19일 남긴 것 기획과 결정 기록, 화면 308장"},{"slug":"history-exam","name":"한국사 실전 시험실","line":"한국사능력검정시험을 실제 시험처럼 풀어 볼 수 있는 웹 시험실이에요.","lead":"브라우저에서 바로 열어서 문제를 풀어 볼 수 있는 정적 웹페이지예요.","k":"product","kind":"제품","year":2026,"status":"라이브","state":"in","yt":null,"facts":[["형태","정적 웹페이지"]],"link":["라이브 열기","/history-exam/"],"text":"한국사 실전 시험실 한국사능력검정시험을 실제 시험처럼 풀어 볼 수 있는 웹 시험실이에요. 브라우저에서 바로 열어서 문제를 풀어 볼 수 있는 정적 웹페이지예요. 형태 정적 웹페이지"},{"slug":"rl-swarm","name":"RL-Swarm 맥 설치 스크립트","line":"맥에 RL-Swarm 노드를 설치하고 최적화하는 스크립트를 공개했어요.","lead":"맥에 RL-Swarm을 설치하고 최적화하는 과정을 스크립트로 묶어서 공개했어요.","k":"archive","kind":"실험 기록","year":2025,"status":"공개","state":"out","yt":null,"facts":[["공개","2025년 5월"]],"link":["저장소 보기","https://github.com/seunghyeon1004/rl-swarm-mac-setup"],"text":"rl-swarm 맥 설치 스크립트 맥에 rl-swarm 노드를 설치하고 최적화하는 스크립트를 공개했어요. 맥에 rl-swarm을 설치하고 최적화하는 과정을 스크립트로 묶어서 공개했어요. 공개 2025년 5월"}]</script>
-</section>
-
+  </section>
+<section class="jeju light" id="jeju" aria-labelledby="jeju-title">
+    <div class="container">
+      <div class="jeju__row">
+        <h2 id="jeju-title">“노형동 요즘 사람 늘었어?”</h2>
+        <span class="origin">물어봅서</span>
+      </div>
+      <div class="jeju__data">
+        <div class="result">
+          <p class="ratio"><span class="visually-hidden">3.5% 증가</span><span aria-hidden="true">+3.5<span>%</span></span></p>
+          <p>각각 28일씩 비교한 노형동 하루 평균 유동인구 변화예요.</p>
+        </div>
+        <div class="calculation">
+          <p class="lead">제주 공공데이터에 말로 질문하는 앱을 만들었어요. AI가 질문을 해석하면 코드가 계산하고, 답에 적힌 숫자를 한 번 더 대조해요.</p>
+          <details class="math">
+            <summary>계산 과정 보기<svg class="icon icon--heart" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg></summary>
+            <dl><div><dt>2025년 8월 5일~9월 1일</dt><dd>1,344,208명</dd></div><div><dt>2026년 8월 4일~31일</dt><dd>1,391,457명</dd></div></dl>
+            <p>하루 평균 차이 47,249명</p>
+            <p>47,249 ÷ 1,344,208 × 100 ≈ 3.5%</p>
+          </details>
+          <a class="text-link" href="/work/mureobopseo/">물어봅서 결과 화면 보기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+<section class="con" id="work" aria-labelledby="work-title">
+    <div class="container">
+      <div class="con__top">
+        <h2 id="work-title">전체 작업 <sup>25</sup></h2>
+        <div class="filter" role="group" aria-label="작업 걸러 보기" hidden>
+          <button class="chip" type="button" data-q="all" aria-pressed="true">전체</button><button class="chip" type="button" data-q="live" aria-pressed="false">공개·운영 중</button><button class="chip" type="button" data-q="video" aria-pressed="false">영상 있는 작업</button><button class="chip" type="button" data-q="contest" aria-pressed="false">해커톤과 공모전</button><button class="chip" type="button" data-q="product" aria-pressed="false">제품</button><button class="chip" type="button" data-q="auto" aria-pressed="false">자동화</button><button class="chip" type="button" data-q="research" aria-pressed="false">연구와 실측</button><button class="chip" type="button" data-q="archive" aria-pressed="false">실험 기록</button>
+        </div>
+      </div>
+      <div class="con__in">
+        <article class="con__view" aria-labelledby="selected-title">
+          <div class="shot con__media"><img loading="lazy" src="/assets/work/thumb/handover.webp" alt="Handover 결과 화면" width="800" height="450"></div>
+          <div class="con__info">
+            <div class="con__title">
+              <h3 id="selected-title" tabindex="-1" class="con__name">Handover</h3>
+              <p class="con__meta">제출 / 2026</p>
+            </div>
+            <p class="con__line">팀에서 한 사람만 아는 일을 찾아내고, 그 사람이 자리를 비울 때 인수인계 문서를 만들어 줘요.</p>
+            <div class="actions con__acts"><a class="btn btn--primary" href="/work/handover/">자세히 보기</a></div>
+            <dl class="con__facts" hidden></dl>
+          </div>
+        </article>
+        <div class="con__side">
+          <p class="con__say" role="status">작업 25개</p>
+          <ol class="picks">
+            <li><a class="pick" href="/work/handover/" data-slug="handover">
+              <span class="pick__name">Handover</span>
+              <span class="pick__kind">해커톤과 공모전</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/nunchi/" data-slug="nunchi">
+              <span class="pick__name">눈치</span>
+              <span class="pick__kind">공개 예정</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/mureobopseo/" data-slug="mureobopseo">
+              <span class="pick__name">물어봅서</span>
+              <span class="pick__kind">해커톤과 공모전</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/seance/" data-slug="seance">
+              <span class="pick__name">Séance</span>
+              <span class="pick__kind">해커톤과 공모전</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/pawrelay/" data-slug="pawrelay">
+              <span class="pick__name">PawRelay</span>
+              <span class="pick__kind">제품</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/video-pipeline/" data-slug="video-pipeline">
+              <span class="pick__name">영상 제작 파이프라인</span>
+              <span class="pick__kind">자동화</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/page100/" data-slug="page100">
+              <span class="pick__name">Page 100</span>
+              <span class="pick__kind">해커톤과 공모전</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/make-dinner/" data-slug="make-dinner">
+              <span class="pick__name">Make Dinner</span>
+              <span class="pick__kind">해커톤과 공모전</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/bare-bones/" data-slug="bare-bones">
+              <span class="pick__name">Bare Bones</span>
+              <span class="pick__kind">해커톤과 공모전</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/heirloom/" data-slug="heirloom">
+              <span class="pick__name">Heirloom</span>
+              <span class="pick__kind">해커톤과 공모전</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/pathfinder/" data-slug="pathfinder">
+              <span class="pick__name">Pathfinder</span>
+              <span class="pick__kind">해커톤과 공모전</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/footnote/" data-slug="footnote">
+              <span class="pick__name">Footnote</span>
+              <span class="pick__kind">해커톤과 공모전</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/roadschool/" data-slug="roadschool">
+              <span class="pick__name">로드스쿨</span>
+              <span class="pick__kind">해커톤과 공모전</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/olpark30/" data-slug="olpark30">
+              <span class="pick__name">올팍 30분</span>
+              <span class="pick__kind">해커톤과 공모전</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/thesis-redteam/" data-slug="thesis-redteam">
+              <span class="pick__name">가설 레드팀</span>
+              <span class="pick__kind">해커톤과 공모전</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/mesh/" data-slug="mesh">
+              <span class="pick__name">맥 미니 4대 영상 생성</span>
+              <span class="pick__kind">연구와 실측</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/f301/" data-slug="f301">
+              <span class="pick__name">F301</span>
+              <span class="pick__kind">연구와 실측</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/blog-auto/" data-slug="blog-auto">
+              <span class="pick__name">블로그 자동 발행</span>
+              <span class="pick__kind">자동화</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/skillsets/" data-slug="skillsets">
+              <span class="pick__name">Claude Code 스킬셋</span>
+              <span class="pick__kind">연구와 실측</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/handoff-proof/" data-slug="handoff-proof">
+              <span class="pick__name">Handoff Proof</span>
+              <span class="pick__kind">연구와 실측</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/krx/" data-slug="krx">
+              <span class="pick__name">KRX 스크리너와 매매 봇</span>
+              <span class="pick__kind">실험 기록</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/trading-lab/" data-slug="trading-lab">
+              <span class="pick__name">수익화 봇 실험</span>
+              <span class="pick__kind">실험 기록</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/waning-moon/" data-slug="waning-moon">
+              <span class="pick__name">잔월의 서약</span>
+              <span class="pick__kind">실험 기록</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/history-exam/" data-slug="history-exam">
+              <span class="pick__name">한국사 실전 시험실</span>
+              <span class="pick__kind">제품</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+<li><a class="pick" href="/work/rl-swarm/" data-slug="rl-swarm">
+              <span class="pick__name">RL-Swarm 맥 설치 스크립트</span>
+              <span class="pick__kind">실험 기록</span>
+              <svg class="icon icon--next" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+    <script type="application/json" id="works">[{"name":"Handover","slug":"handover","line":"팀에서 한 사람만 아는 일을 찾아내고, 그 사람이 자리를 비울 때 인수인계 문서를 만들어 줘요.","year":2026,"status":"제출","state":"out","kind":"해커톤과 공모전","k":"contest","img":"/assets/work/handover.webp","thumb":"/assets/work/thumb/handover.webp","yt":"4RExDCLApl8","facts":[["대회","Atlassian Codegeist 2026"],["플랫폼","Forge, Rovo 에이전트, MCP"],["시연 데이터","이슈 74개, 문서 14개, 가상 인물 5명"]],"link":["저장소","https://github.com/seunghyeon1004/handover-codegeist"]},{"name":"눈치","slug":"nunchi","line":"Claude Code에서 내린 결정을 Codex의 새 대화에서도 이유와 함께 찾아봐요.","year":2026,"status":"공개 예정","state":"out","kind":"제품","k":"product","img":null,"thumb":null,"yt":null,"facts":[["함께 쓰는 도구","Claude Code, Codex"],["찾는 내용","결정과 이유, 다음 할 일"],["저장 방식","비공개 Git 또는 로컬"]],"link":null},{"name":"물어봅서","slug":"mureobopseo","line":"동네 데이터를 말로 물어보면 직접 계산해서 답해 줘요. 답에 쓴 숫자가 맞는지도 하나씩 확인해요.","year":2026,"status":"제출","state":"out","kind":"해커톤과 공모전","k":"contest","img":"/assets/work/mureobopseo.webp","thumb":"/assets/work/thumb/mureobopseo.webp","yt":"QegpU0ibnRc","facts":[["대회","제주 AI·빅데이터 AI Agent 챌린지"],["쓰는 자료","제주데이터허브 8종"],["다루는 범위","읍면동 43곳"]],"link":null},{"name":"Séance","slug":"seance","line":"코드 한 줄을 고르면 그 줄의 git 기록만 가지고 왜 그렇게 짰는지 답해요. 인용이 진짜인지도 검사해요.","year":2026,"status":"라이브","state":"in","kind":"해커톤과 공모전","k":"contest","img":"/assets/work/seance.webp","thumb":"/assets/work/thumb/seance.webp","yt":"pHCNYkefrOI","facts":[["대회","Kiroween 2026, Costume Contest 부문"],["검증 방식","인용한 커밋과 문장을 코드로 대조"],["만든 도구","Kiro"]],"link":["라이브 열기","https://seance-kiro.onrender.com"]},{"name":"PawRelay","slug":"pawrelay","line":"가족이 같이 반려동물을 돌볼 때 밥, 약, 산책을 누가 했는지 한곳에 남겨요.","year":2026,"status":"출시","state":"in","kind":"제품","k":"product","img":"/assets/work/pawrelay.webp","thumb":"/assets/work/thumb/pawrelay.webp","yt":null,"facts":[["배포","구글 플레이"],["2026년 8월 8일 기록","177개 국가와 지역에 버전 38 제공"],["만든 범위","앱, 서버, 법적 고지 페이지"]],"link":["Google Play에서 보기","https://play.google.com/store/apps/details?id=com.pawrelay.app"]},{"name":"영상 제작 파이프라인","slug":"video-pipeline","line":"대본 파일 하나만 있으면 화면, 자막, 내레이션, 효과음까지 코드로 영상이 만들어져요.","year":2026,"status":"운영 중","state":"in","kind":"자동화","k":"auto","img":null,"thumb":null,"yt":"ybIdb08caAo","facts":[["렌더","HyperFrames, Remotion, ffmpeg"],["검사","두 번 렌더 일치, 한 프레임 깜빡임, 음량"],["코드","비공개"]],"link":null},{"name":"Page 100","slug":"page100","line":"옛날 텔레텍스트를 되살려 봤어요. 오늘 뉴스와 날씨를 40열 24행 화면에서 세 자리 숫자로 넘겨 봐요.","year":2026,"status":"라이브","state":"in","kind":"해커톤과 공모전","k":"contest","img":"/assets/work/page100.webp","thumb":"/assets/work/thumb/page100.webp","yt":"emK-JwUHP4U","facts":[["대회","Kiroween 2026, Resurrection 부문"],["화면 규격","40열 24행, 8색"],["분량","30페이지, 43화면"]],"link":["라이브 열기","https://page100-kiro.onrender.com"]},{"name":"Make Dinner","slug":"make-dinner","line":"레시피를 붙여 넣으면 모든 요리가 동시에 따뜻하게 끝나도록 순서를 짜 줘요.","year":2026,"status":"라이브","state":"in","kind":"해커톤과 공모전","k":"contest","img":"/assets/work/make-dinner.webp","thumb":"/assets/work/thumb/make-dinner.webp","yt":"u6hX7Y6fl2M","facts":[["대회","Kiroween 2026, Frankenstein 부문"],["샘플 저녁","5개"],["예시","일요일 로스트 4가지 요리, 17단계, 1시간 55분"]],"link":["라이브 열기","https://make-dinner-kiro.onrender.com"]},{"name":"Bare Bones","slug":"bare-bones","line":"결정표 하나만 쓰면 질문형 앱이 돼요. 빠진 경우나 서로 부딪히는 규칙은 검사기가 찾아 줘요.","year":2026,"status":"라이브","state":"in","kind":"해커톤과 공모전","k":"contest","img":"/assets/work/bare-bones.webp","thumb":"/assets/work/thumb/bare-bones.webp","yt":"DINqS8hQrLo","facts":[["대회","Kiroween 2026, Skeleton Crew 부문"],["분리배출 표","960가지 조합, 규칙 33개, 빈틈 0, 충돌 0"],["라이선스 표","32가지 조합, 규칙 7개, 빈틈 0, 충돌 0"]],"link":["라이브 열기","https://seunghyeon1004.github.io/bare-bones-kiro/"]},{"name":"Heirloom","slug":"heirloom","line":"정해 둔 기간 동안 안부 확인이 끊기면 상속인이 자기 몫을 찾아갈 수 있는 솔라나 금고예요.","year":2026,"status":"라이브","state":"in","kind":"해커톤과 공모전","k":"contest","img":"/assets/work/heirloom.webp","thumb":"/assets/work/thumb/heirloom.webp","yt":"LiBoJAFgH70","facts":[["대회","MLH Solana Hackathon"],["배포","솔라나 devnet, 시험용 SOL"],["성격","시제품이고 법적 유언은 아니에요"]],"link":["라이브 열기","https://heirloom-nine-gray.vercel.app"]},{"name":"Pathfinder","slug":"pathfinder","line":"1997년에 화성 탐사선을 멈춰 세운 버그를 QNX 8.0에서 다시 일으키고, 자동으로 잡아내요.","year":2026,"status":"제출","state":"out","kind":"해커톤과 공모전","k":"contest","img":"/assets/work/pathfinder.webp","thumb":"/assets/work/thumb/pathfinder.webp","yt":"BSZ6h-TZpr0","facts":[["대회","QNX 해커톤, Developer Tooling 부문"],["검증 환경","QNX SDP 8.0 가상 머신에서 기록한 실제 트레이스"],["찾는 문제","우선순위 역전, 교착, 마감 누락, CPU 기아"]],"link":["저장소","https://github.com/seunghyeon1004/pathfinder-qnx"]},{"name":"Footnote","slug":"footnote","line":"AI가 답할 때마다 사용료를 조금씩 걷어서, 실제로 인용된 출처에 나눠 줘요.","year":2026,"status":"제출","state":"out","kind":"해커톤과 공모전","k":"contest","img":"/assets/work/footnote.webp","thumb":"/assets/work/thumb/footnote.webp","yt":"ybIdb08caAo","facts":[["대회","PayPal 해커톤, NEAR 해커톤"],["결제","PayPal 샌드박스, NEAR 테스트넷"],["라이선스","MIT"]],"link":["저장소","https://github.com/seunghyeon1004/footnote"]},{"name":"로드스쿨","slug":"roadschool","line":"달리는 차를 교실로 만들었어요. 뒷좌석 아이가 지금 지나는 곳 이야기를 목소리로 들어요.","year":2026,"status":"제출","state":"out","kind":"해커톤과 공모전","k":"contest","img":"/assets/work/roadschool.webp","thumb":"/assets/work/thumb/roadschool.webp","yt":"t3vJy4xiwxs","facts":[["대회","현대자동차그룹 차량용 앱 개발 공모전"],["형태","웹 시제품, 주행 시뮬레이션"],["시연 경로","서울 잠실에서 강릉 경포"]],"link":["저장소","https://github.com/seunghyeon1004/roadschool"]},{"name":"올팍 30분","slug":"olpark30","line":"공연 끝나고 주차장에서 기다리는 시간을 올림픽공원 산책으로 바꿔 줘요.","year":2026,"status":"라이브","state":"in","kind":"해커톤과 공모전","k":"contest","img":null,"thumb":null,"yt":null,"facts":[["대회","한국체육산업개발 공공데이터 활용 경진대회"],["자료","공공데이터포털 입출차 기록, 공연 정보"],["형태","정적 웹앱"]],"link":["라이브 열기","https://seunghyeon1004.github.io/olpark30/"]},{"name":"가설 레드팀","slug":"thesis-redteam","line":"투자 가설에 깔린 사실을 미국 공시 원문으로 다시 계산해서, 틀린 전제를 걸러내요.","year":2026,"status":"제출","state":"out","kind":"해커톤과 공모전","k":"contest","img":null,"thumb":null,"yt":null,"facts":[["대회","KIC AI 에이전트 공모전"],["자료","SEC EDGAR 원공시, 기준일까지 공개된 것만"],["구현","파이썬 표준 라이브러리"]],"link":["저장소 보기","https://github.com/seunghyeon1004/thesis-redteam-live"]},{"name":"맥 미니 4대 영상 생성","slug":"mesh","line":"맥 미니 4대를 썬더볼트로 묶어서, 한 대로는 버거운 영상 모델을 나눠 돌려 봤어요.","year":2026,"status":"공개","state":"out","kind":"연구와 실측","k":"research","img":"/assets/work/mesh.webp","thumb":"/assets/work/thumb/mesh.webp","yt":"UWLWwA30DeU","facts":[["장비","맥 미니 M4 Pro 24GB 4대"],["3초 영상, 1대","338.2초"],["3초 영상, 2대","209.0초"]],"link":["비교 영상 보기","https://youtube.com/shorts/9YtuoVPRdM0"]},{"name":"F301","slug":"f301","line":"수익이 안 난 매매 전략이에요. 누구나 다시 계산해 볼 수 있게 마이너스 결과 그대로 남겼어요.","year":2026,"status":"공개","state":"out","kind":"연구와 실측","k":"research","img":"/assets/work/f301.webp","thumb":"/assets/work/thumb/f301.webp","yt":null,"facts":[["거래 수","190건"],["기본 누적 수익률","-24.24%"],["같은 기간 UPRO 보유","+26.40%"]],"link":["저장소 보기","https://github.com/seunghyeon1004/stock-ai-negative-results-reproducibility"]},{"name":"블로그 자동 발행","slug":"blog-auto","line":"글마다 공식 자료를 먼저 모으고, 검수를 통과한 글만 올려요.","year":2026,"status":"운영 중","state":"in","kind":"자동화","k":"auto","img":null,"thumb":null,"yt":null,"facts":[["발행처","네이버 블로그, 구글 블로거"],["코드","비공개"]],"link":["네이버 블로그","https://blog.naver.com/seunghyeonlab"]},{"name":"Claude Code 스킬셋","slug":"skillsets","line":"Claude Code 스킬을 어떻게 고르고 이어 붙일지 정리한 판단 체계예요. 한국어와 영어로 만들었어요.","year":2026,"status":"보관","state":"out","kind":"연구와 실측","k":"research","img":null,"thumb":null,"yt":null,"facts":[["단계","기술 미리보기"],["경로","20개 모두 검토 보류"],["코드","보관"]],"link":null},{"name":"Handoff Proof","slug":"handoff-proof","line":"남한테 넘길 파이썬 프로그램이 진짜 돌아가는지 새 환경에서 돌려 보고, 그 증거를 묶어 줘요.","year":2026,"status":"공개","state":"out","kind":"연구와 실측","k":"research","img":null,"thumb":null,"yt":null,"facts":[["계기","DEV Hacktoberfest 오픈소스 AI 챌린지"],["모델","로컬 Qwen, 클라우드 키 없음"],["구현","파이썬 표준 라이브러리"]],"link":["저장소 보기","https://github.com/seunghyeon1004/handoff-proof"]},{"name":"KRX 스크리너와 매매 봇","slug":"krx","line":"국내 주식을 골라서 자동으로 사고팔던 봇이에요. 2026년 5월에 운영을 끝냈어요.","year":2026,"status":"종료","state":"out","kind":"실험 기록","k":"archive","img":null,"thumb":null,"yt":null,"facts":[["종료일","2026년 5월 7일"],["코드","비공개 보관"]],"link":["당시 대시보드","/krx-dashboard.html"]},{"name":"수익화 봇 실험","slug":"trading-lab","line":"예측 시장, 펀딩비, 차익거래 봇을 차례로 만들어 검증해 봤는데, 통과한 전략이 없어서 접었어요.","year":2026,"status":"종료","state":"out","kind":"실험 기록","k":"archive","img":null,"thumb":null,"yt":null,"facts":[["2026년 11월 재검토","수익 입증 전략 0개"],["코드","비공개 보관"]],"link":["당시 대시보드","/dashboard.html"]},{"name":"잔월의 서약","slug":"waning-moon","line":"다크 판타지 액션 게임을 만들다가 2026년 10월에 멈췄어요. 기록만 남겨 뒀어요.","year":2026,"status":"종료","state":"out","kind":"실험 기록","k":"archive","img":"/assets/work/waning-moon.webp","thumb":"/assets/work/thumb/waning-moon.webp","yt":null,"facts":[["계기","OpenAI Game Builders Seoul, 트랙 1"],["종료일","2026년 10월 19일"],["남긴 것","기획과 결정 기록, 화면 308장"]],"link":["웹 버전 저장소","https://github.com/seunghyeon1004/waning-moon-oath-bell-of-ash"]},{"name":"한국사 실전 시험실","slug":"history-exam","line":"한국사능력검정시험을 실제 시험처럼 풀어 볼 수 있는 웹 시험실이에요.","year":2026,"status":"라이브","state":"in","kind":"제품","k":"product","img":null,"thumb":null,"yt":null,"facts":[["형태","정적 웹페이지"]],"link":["라이브 열기","/history-exam/"]},{"name":"RL-Swarm 맥 설치 스크립트","slug":"rl-swarm","line":"맥에 RL-Swarm 노드를 설치하고 최적화하는 스크립트를 공개했어요.","year":2025,"status":"공개","state":"out","kind":"실험 기록","k":"archive","img":null,"thumb":null,"yt":null,"facts":[["공개","2025년 5월"]],"link":["저장소 보기","https://github.com/seunghyeon1004/rl-swarm-mac-setup"]}]</script>
+  </section>
 <section class="try" id="try" aria-labelledby="try-title">
-  <div class="container try__in">
-    <div class="try__text">
-      <h2 id="try-title">본인 사진으로도 해보세요</h2>
-      <p class="lead">사진을 올리면 이 기기에서 바로 입체로 바꿔 줘요. 사진은 어디로도 안 보내요.</p>
-      <div class="actions">
-        <button class="btn btn--primary" type="button" data-sample>예시 사진으로 해보기</button>
-        <label class="btn try__file">내 사진 고르기<input class="visually-hidden" type="file" accept="image/*"></label>
-        <button class="btn" type="button" data-depth aria-pressed="false" hidden>깊이 지도 보기</button>
+    <div class="container">
+      <h2 id="try-title">사진 실험실</h2>
+      <div class="try__in">
+        <figure class="shot try__stage">
+          <img src="/assets/try/sample.webp" alt="첫 영상 속 돌 부두와 붉은 고깃배" loading="lazy" width="1280" height="720">
+          <canvas aria-hidden="true"></canvas>
+        </figure>
+        <div class="try__text">
+          <p class="lead">첫 화면에서 배와 먼 산이 다르게 움직이는 건 거리 차이 때문이에요. 내 사진에서도 가까운 곳과 먼 곳을 나눠 보세요.</p>
+          <div class="actions" data-try-controls hidden>
+            <label class="btn btn--primary try__file"><svg class="icon icon--upload" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 16V3M6 9l6-6 6 6M3 16v5h18v-5"/></svg>내 사진 고르기<input class="visually-hidden" type="file" accept="image/png,image/jpeg,image/webp,image/avif,image/gif"></label>
+            <button class="btn" type="button" data-sample>예시로 해보기</button>
+            </div>
+          <div class="try__modes" aria-label="사진 제어" role="group">
+            <button class="text-link" type="button" data-scan aria-pressed="false" hidden>입자로 보기</button>
+            <button class="text-link" type="button" data-depth aria-pressed="false" hidden>깊이 지도 보기</button>
+            <button class="text-link" type="button" data-erase hidden>초기화</button>
+          </div>
+          <p class="privacy">사진은 기기 안에서만 처리해요. 내 사진을 고르면 처음 한 번 약 50MB의 모델을 받아요.</p>
+          <p class="try__status" role="status"></p>
+          <noscript>사진 실험실을 사용하려면 자바스크립트를 켜 주세요.</noscript>
+        </div>
       </div>
-      <p class="try__status" role="status">처음 한 번은 모델 50MB를 받느라 조금 걸려요.</p>
     </div>
-    <figure class="shot try__stage">
-      <img src="/assets/try/sample.webp" alt="돌 부두에 매인 붉은 고깃배와 불 켜진 집들. AI로 만든 영상의 한 장면입니다." loading="lazy" width="1280" height="720">
-      <canvas aria-hidden="true"></canvas>
-    </figure>
-  </div>
-</section>
-
-<section class="proof" aria-labelledby="proof-title">
-  <div class="container proof__in">
-    <div class="proof__text">
-      <h2 id="proof-title">338초 걸리던 걸 165초로 줄였어요</h2>
-      <p class="lead">책상에 있는 맥 미니 세 대를 케이블로 묶어서 영상 모델 하나를 나눠 돌려 봤어요. 옆 영상이 그렇게 뽑은 거예요.</p>
-      <a class="btn" href="/work/mesh/">어떻게 했는지 보기</a>
+  </section>
+<section class="proof" id="mesh" aria-labelledby="proof-title">
+    <div class="container proof__in">
+      <div class="proof__text">
+        <h2 id="proof-title">3초짜리 영상 한 편.<br>173.4초를 줄였어요.</h2>
+        <p class="lead">썬더볼트로 연결한 맥 미니에 영상 모델 하나를 나눠 돌렸어요. 같은 3초 영상을 만들 때 걸린 시간을 쟀어요.</p>
+        <ol class="bars">
+          <li><span>맥 미니 1대</span><span class="track" aria-hidden="true"><span style="--amount:1.0000"></span></span><b>338.2초</b></li><li><span>맥 미니 2대</span><span class="track" aria-hidden="true"><span style="--amount:0.6180"></span></span><b>209.0초</b></li><li><span>맥 미니 3대</span><span class="track" aria-hidden="true"><span style="--amount:0.4873"></span></span><b>164.8초</b></li>
+        </ol>
+        <a class="text-link" href="/work/mesh/">장비와 실험 방법 보기</a>
+      </div>
+      <figure>
+        <div class="feature" data-feature>
+          <video class="shot proof__film" src="/assets/work/mesh-film.mp4" poster="/assets/work/mesh-film.webp" controls muted playsinline preload="none" width="672" height="384" aria-label="맥 미니 4대로 만든 항구 영상"></video>
+          <button type="button" class="feature__cue" hidden aria-label="항구 영상 재생, 26초"><svg class="icon icon--play" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m7 4 13 8-13 8z" stroke-linejoin="round" fill="currentColor"/></svg><span>00:26</span></button>
+        </div>
+        <figcaption>맥 미니 4대로 따로 만든 AI 항구 영상이에요.</figcaption>
+      </figure>
     </div>
-    <div class="proof__side">
-    <video class="shot proof__film" src="/assets/work/mesh-film.mp4" poster="/assets/work/mesh-film.webp" controls muted loop playsinline preload="none" width="672" height="384" aria-label="맥 미니 4대로 만든 항구 영상"></video>
-    <ol class="bars">
-      <li><span class="bars__k">맥 미니 1대</span><span class="bars__track"><span class="bars__bar" style="--v:1.000"></span></span><span class="bars__v num">338.2초</span></li>
-      <li><span class="bars__k">맥 미니 2대</span><span class="bars__track"><span class="bars__bar" style="--v:0.618"></span></span><span class="bars__v num">209.0초</span></li>
-      <li><span class="bars__k">맥 미니 3대</span><span class="bars__track"><span class="bars__bar" style="--v:0.487"></span></span><span class="bars__v num">164.8초</span></li>
-    </ol>
+  </section>
+<section class="cinema" id="films" aria-labelledby="films-title">
+    <div class="container">
+      <div class="film__heading">
+        <h2 id="films-title">멈춘 시계의 도시</h2>
+        <a class="text-link" href="/film/ko/">단편영화 더 보기</a>
+      </div>
+      <div class="screen feature" data-feature>
+        <video src="/assets/film/city.mp4" poster="/assets/film/city.jpg" preload="none" controls playsinline width="960" height="544" aria-label="대사 없는 AI 단편영화 멈춘 시계의 도시"><track kind="captions" src="/assets/film/city.ko.vtt" srclang="ko" label="한국어" default><track kind="captions" src="/assets/film/city.en.vtt" srclang="en" label="English"></video>
+        <button type="button" class="feature__cue" hidden aria-label="멈춘 시계의 도시 재생, 2분 36초"><svg class="icon icon--play" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m7 4 13 8-13 8z" stroke-linejoin="round" fill="currentColor"/></svg><span>02:36</span></button>
+      </div>
+      <p class="caption">정오가 되자 도시가 멈추고, 시계공과 기계 참새만 움직여요. MiniMax H3로 만든 대사 없는 AI 단편이에요.</p>
+      <details class="film__notes">
+        <summary>글로 읽기 · 결말 포함<svg class="icon icon--heart" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg></summary>
+        <p>황동으로 만든 도시 오르비스의 시계는 모두 시계탑을 따라가요. 시계공이 작은 기계 새에 푸른 돌을 끼워 넣어요. 정오가 되자 시계탑이 멈춰요. 바퀴는 구르다 말고, 날던 새들도 공중에 멈춰 있어요.</p>
+        <p>탑을 오른 시계공은 커다란 푸른 수정에 난 금을 발견해요. 기계 새에서 빛나는 돌을 꺼내 그 틈에 끼우자 톱니바퀴를 따라 푸른 빛이 번져요. 종이 울리고 거리가 다시 움직여요. 그날 밤 시계공은 작업대로 돌아와요.</p>
+      </details>
     </div>
-  </div>
-</section>
-
-<section class="contact" id="contact" aria-labelledby="contact-title">
-  <div class="container contact__in">
-    <h2 id="contact-title">같이 만들어 보고 싶은 게 있으면 편하게 연락 주세요</h2>
-    <div class="actions">
-      <a class="btn" href="https://kmong.com/gig/789934" target="_blank" rel="noopener">크몽에서 문의하기</a>
-      <a class="btn" href="https://x.com/baegseungh7061" target="_blank" rel="noopener">X로 연락하기</a>
-    </div>
-  </div>
-</section>
+  </section>
 </main>
-<footer class="foot">
-  <div class="container foot__in">
-    <div class="foot__about">
-      <p class="foot__mark">Seunghyeon</p>
-      <p>AI로 영상, 앱, 자동화를 직접 만들고 돌려요. 첫 화면 영상은 Grok으로 만들고 깊이는 제가 따로 계산해서 입혔어요. 숫자는 전부 각 프로젝트 기록에서 확인한 값이에요.</p>
+<footer class="foot" id="contact">
+    <div class="container foot__in">
+      <section class="foot__about">
+        <h2>Seunghyeon</h2>
+        <p>AI로 앱을 만들고 API를 연결해 반복 작업을 자동화해요. 홈의 항구 영상은 Grok으로 만들고 프레임마다 거리를 계산해 입자로 표현했어요.</p>
+      </section>
+      <nav aria-label="연락처">
+        <h3 id="contact-title">연락</h3>
+        <a href="https://www.upwork.com/freelancers/~0174b0a69c6fc7c34d" target="_blank" rel="noopener noreferrer">업워크</a>
+        <a href="https://kmong.com/gig/789934" target="_blank" rel="noopener noreferrer">크몽</a>
+        <a href="https://x.com/baegseungh7061" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="https://github.com/seunghyeon1004" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+      <nav aria-label="운영 중인 페이지">
+        <h3>운영 중인 페이지</h3>
+        <a href="/pawrelay/">PawRelay</a>
+        <a href="/pawrelay/privacy-policy.html">PawRelay 개인정보처리방침</a>
+        <a href="/fox-after-school-lab/">Fox’s After-School Lab</a>
+        <a href="/history-exam/">한국사 실전 시험실</a>
+      </nav>
+      <a class="back" href="#top" aria-label="맨 위로"><svg class="icon icon--up" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a>
     </div>
-    <nav class="foot__col" aria-label="연락처">
-      <p class="foot__head">연락</p>
-      <a href="https://kmong.com/gig/789934" target="_blank" rel="noopener">크몽 서비스</a>
-      <a href="https://x.com/baegseungh7061" target="_blank" rel="noopener">X @baegseungh7061</a>
-      <a href="https://github.com/seunghyeon1004" target="_blank" rel="noopener">GitHub</a>
-    </nav>
-    <nav class="foot__col" aria-label="운영 중인 페이지">
-      <p class="foot__head">운영 중인 페이지</p>
-      <a href="/pawrelay/">PawRelay 소개</a>
-      <a href="/pawrelay/privacy-policy.html">PawRelay 개인정보 처리방침</a>
-      <a href="/fox-after-school-lab/">Fox’s After-School Lab</a>
-      <a href="/history-exam/">한국사 실전 시험실</a>
-    </nav>
-  </div>
-</footer>
-<script src="/assets/js/site.js" defer></script>
+  </footer>
 <script type="module" src="/assets/js/stage.js"></script>
+<script type="module" src="/assets/js/site.js"></script>
 </body>
 </html>

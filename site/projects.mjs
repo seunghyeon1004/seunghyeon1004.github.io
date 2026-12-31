@@ -1,6 +1,6 @@
-// 포트폴리오에 실리는 프로젝트 목록. 이 파일만 고치고 `node build.mjs`를 돌리면 전체 페이지가 다시 만들어진다.
+// 포트폴리오에 실리는 프로젝트 목록. 영어 문안은 site/english.mjs에 함께 적고 `node build.mjs`를 돌리면 전체 페이지가 다시 만들어진다.
 // 숫자는 각 프로젝트의 NUMBERS.md / README / docs/portfolio-evidence.md 에서 확인된 값만 쓴다.
-// state: 'in' = 지금 열어볼 수 있음(청록 표시), 'out' = 기록으로 남은 것(테두리 표시)
+// state: 'in' = 지금 열어볼 수 있음, 'out' = 기록 또는 공개 예정
 
 export const kinds = {
   contest: '해커톤과 공모전',
@@ -11,6 +11,17 @@ export const kinds = {
 };
 
 export const projects = [
+  {
+    slug: 'nunchi', name: '눈치', year: 2026, kind: 'product', status: '공개 예정', state: 'out',
+    line: 'Claude Code에서 내린 결정을 Codex의 새 대화에서도 이유와 함께 찾아봐요.',
+    body: [
+      '새 대화에서 처음부터 다시 설명하는 일이 아까웠어요. 그래서 결정과 이유, 다음 할 일을 파일에 적어 두고 작업 이름이나 짧은 단서로 찾는 도구를 만들고 있어요.',
+      'Claude Code와 Codex가 같은 기록을 읽어요. 다른 컴퓨터에서 이어갈 때는 비공개 Git 저장소로 기록을 동기화해요. Git 없이 한 기기에서 쓰는 버전도 준비하고 있어요.',
+      '동기화 대상은 기록이에요. 작업 파일은 따로 옮기고 대화는 새로 열어요.',
+    ],
+    facts: [['함께 쓰는 도구', 'Claude Code, Codex'], ['찾는 내용', '결정과 이유, 다음 할 일'], ['저장 방식', '비공개 Git 또는 로컬']],
+    links: [],
+  },
   {
     slug: 'mureobopseo', name: '물어봅서', year: 2026, kind: 'contest', status: '제출', state: 'out', img: true,
     line: '동네 데이터를 말로 물어보면 직접 계산해서 답해 줘요. 답에 쓴 숫자가 맞는지도 하나씩 확인해요.',
@@ -141,7 +152,7 @@ export const projects = [
       '기획부터 구글 플레이 출시, 약관과 개인정보 처리방침, 계정 삭제 절차까지 혼자 만들고 운영했어요.',
     ],
     facts: [['배포', '구글 플레이'], ['2026년 8월 8일 기록', '177개 국가와 지역에 버전 38 제공'], ['만든 범위', '앱, 서버, 법적 고지 페이지']],
-    links: [['앱 소개 페이지', '/pawrelay/']],
+    links: [['Google Play에서 보기', 'https://play.google.com/store/apps/details?id=com.pawrelay.app'], ['앱 소개 페이지', '/pawrelay/']],
   },
   {
     slug: 'mesh', name: '맥 미니 4대 영상 생성', year: 2026, kind: 'research', status: '공개', state: 'out', img: true,
